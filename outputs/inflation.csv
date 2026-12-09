@@ -1,0 +1,643 @@
+location,month,series,inflation_pct
+Baguio City,2018-01,all_items,
+Baguio City,2018-01,baseline,
+Baguio City,2018-01,food_heavy,
+Baguio City,2018-02,all_items,
+Baguio City,2018-02,baseline,
+Baguio City,2018-02,food_heavy,
+Baguio City,2018-03,all_items,
+Baguio City,2018-03,baseline,
+Baguio City,2018-03,food_heavy,
+Baguio City,2018-04,all_items,
+Baguio City,2018-04,baseline,
+Baguio City,2018-04,food_heavy,
+Baguio City,2018-05,all_items,
+Baguio City,2018-05,baseline,
+Baguio City,2018-05,food_heavy,
+Baguio City,2018-06,all_items,
+Baguio City,2018-06,baseline,
+Baguio City,2018-06,food_heavy,
+Baguio City,2018-07,all_items,
+Baguio City,2018-07,baseline,
+Baguio City,2018-07,food_heavy,
+Baguio City,2018-08,all_items,
+Baguio City,2018-08,baseline,
+Baguio City,2018-08,food_heavy,
+Baguio City,2018-09,all_items,
+Baguio City,2018-09,baseline,
+Baguio City,2018-09,food_heavy,
+Baguio City,2018-10,all_items,
+Baguio City,2018-10,baseline,
+Baguio City,2018-10,food_heavy,
+Baguio City,2018-11,all_items,
+Baguio City,2018-11,baseline,
+Baguio City,2018-11,food_heavy,
+Baguio City,2018-12,all_items,
+Baguio City,2018-12,baseline,
+Baguio City,2018-12,food_heavy,
+Baguio City,2019-01,all_items,3.593429
+Baguio City,2019-01,baseline,2.131803
+Baguio City,2019-01,food_heavy,1.432225
+Baguio City,2019-02,all_items,2.854230
+Baguio City,2019-02,baseline,1.423415
+Baguio City,2019-02,food_heavy,0.506971
+Baguio City,2019-03,all_items,2.121212
+Baguio City,2019-03,baseline,0.836188
+Baguio City,2019-03,food_heavy,0.251889
+Baguio City,2019-04,all_items,2.727273
+Baguio City,2019-04,baseline,1.545509
+Baguio City,2019-04,food_heavy,0.881168
+Baguio City,2019-05,all_items,2.615694
+Baguio City,2019-05,baseline,1.503835
+Baguio City,2019-05,food_heavy,0.751691
+Baguio City,2019-06,all_items,1.601602
+Baguio City,2019-06,baseline,0.329489
+Baguio City,2019-06,food_heavy,-0.199651
+Baguio City,2019-07,all_items,1.498501
+Baguio City,2019-07,baseline,0.907314
+Baguio City,2019-07,food_heavy,0.375846
+Baguio City,2019-08,all_items,1.092354
+Baguio City,2019-08,baseline,0.000000
+Baguio City,2019-08,food_heavy,-0.398010
+Baguio City,2019-09,all_items,0.098039
+Baguio City,2019-09,baseline,-1.173365
+Baguio City,2019-09,food_heavy,-1.514411
+Baguio City,2019-10,all_items,0.392542
+Baguio City,2019-10,baseline,-0.637099
+Baguio City,2019-10,food_heavy,-0.735114
+Baguio City,2019-11,all_items,1.080550
+Baguio City,2019-11,baseline,0.335124
+Baguio City,2019-11,food_heavy,0.296369
+Baguio City,2019-12,all_items,2.681231
+Baguio City,2019-12,baseline,2.791585
+Baguio City,2019-12,food_heavy,2.922651
+Baguio City,2020-01,all_items,2.973241
+Baguio City,2020-01,baseline,3.206222
+Baguio City,2020-01,food_heavy,3.252648
+Baguio City,2020-02,all_items,2.973241
+Baguio City,2020-02,baseline,2.851987
+Baguio City,2020-02,food_heavy,3.102144
+Baguio City,2020-03,all_items,2.769535
+Baguio City,2020-03,baseline,2.382855
+Baguio City,2020-03,food_heavy,2.587940
+Baguio City,2020-04,all_items,2.556539
+Baguio City,2020-04,baseline,1.968172
+Baguio City,2020-04,food_heavy,2.670327
+Baguio City,2020-05,all_items,1.666667
+Baguio City,2020-05,baseline,0.523483
+Baguio City,2020-05,food_heavy,0.945039
+Baguio City,2020-06,all_items,2.068966
+Baguio City,2020-06,baseline,1.398219
+Baguio City,2020-06,food_heavy,1.575394
+Baguio City,2020-07,all_items,2.559055
+Baguio City,2020-07,baseline,2.106309
+Baguio City,2020-07,food_heavy,2.296555
+Baguio City,2020-08,all_items,2.259332
+Baguio City,2020-08,baseline,2.089344
+Baguio City,2020-08,food_heavy,2.247752
+Baguio City,2020-09,all_items,1.762977
+Baguio City,2020-09,baseline,0.974572
+Baguio City,2020-09,food_heavy,0.868056
+Baguio City,2020-10,all_items,1.466276
+Baguio City,2020-10,baseline,0.473490
+Baguio City,2020-10,food_heavy,0.296223
+Baguio City,2020-11,all_items,1.554908
+Baguio City,2020-11,baseline,1.051132
+Baguio City,2020-11,food_heavy,1.181975
+Baguio City,2020-12,all_items,2.224371
+Baguio City,2020-12,baseline,2.202901
+Baguio City,2020-12,food_heavy,2.521420
+Baguio City,2021-01,all_items,2.309913
+Baguio City,2021-01,baseline,2.649618
+Baguio City,2021-01,food_heavy,3.345543
+Baguio City,2021-02,all_items,2.598653
+Baguio City,2021-02,baseline,3.075049
+Baguio City,2021-02,food_heavy,3.644814
+Baguio City,2021-03,all_items,2.406160
+Baguio City,2021-03,baseline,2.961698
+Baguio City,2021-03,food_heavy,3.355376
+Baguio City,2021-04,all_items,1.917546
+Baguio City,2021-04,baseline,2.323998
+Baguio City,2021-04,food_heavy,2.236266
+Baguio City,2021-05,all_items,2.314368
+Baguio City,2021-05,baseline,3.026283
+Baguio City,2021-05,food_heavy,3.104213
+Baguio City,2021-06,all_items,2.606178
+Baguio City,2021-06,baseline,3.253509
+Baguio City,2021-06,food_heavy,3.372723
+Baguio City,2021-07,all_items,2.783109
+Baguio City,2021-07,baseline,3.575946
+Baguio City,2021-07,food_heavy,3.831137
+Baguio City,2021-08,all_items,3.746398
+Baguio City,2021-08,baseline,5.009258
+Baguio City,2021-08,food_heavy,5.373718
+Baguio City,2021-09,all_items,4.812320
+Baguio City,2021-09,baseline,6.971731
+Baguio City,2021-09,food_heavy,7.696090
+Baguio City,2021-10,all_items,5.202312
+Baguio City,2021-10,baseline,8.050660
+Baguio City,2021-10,food_heavy,8.761999
+Baguio City,2021-11,all_items,5.071770
+Baguio City,2021-11,baseline,7.534147
+Baguio City,2021-11,food_heavy,8.128498
+Baguio City,2021-12,all_items,3.689688
+Baguio City,2021-12,baseline,5.209329
+Baguio City,2021-12,food_heavy,5.587393
+Baguio City,2022-01,all_items,3.386642
+Baguio City,2022-01,baseline,4.873544
+Baguio City,2022-01,food_heavy,5.127599
+Baguio City,2022-02,all_items,3.564728
+Baguio City,2022-02,baseline,5.441823
+Baguio City,2022-02,food_heavy,5.829596
+Baguio City,2022-03,all_items,4.417293
+Baguio City,2022-03,baseline,6.909298
+Baguio City,2022-03,food_heavy,7.393365
+Baguio City,2022-04,all_items,5.174036
+Baguio City,2022-04,baseline,8.201083
+Baguio City,2022-04,food_heavy,8.749406
+Baguio City,2022-05,all_items,5.937795
+Baguio City,2022-05,baseline,9.556054
+Baguio City,2022-05,food_heavy,10.322581
+Baguio City,2022-06,all_items,6.208843
+Baguio City,2022-06,baseline,10.070814
+Baguio City,2022-06,food_heavy,11.026435
+Baguio City,2022-07,all_items,5.975724
+Baguio City,2022-07,baseline,10.028653
+Baguio City,2022-07,food_heavy,10.881316
+Baguio City,2022-08,all_items,4.722222
+Baguio City,2022-08,baseline,7.879350
+Baguio City,2022-08,food_heavy,8.623088
+Baguio City,2022-09,all_items,4.591368
+Baguio City,2022-09,baseline,7.460841
+Baguio City,2022-09,food_heavy,7.922374
+Baguio City,2022-10,all_items,5.128205
+Baguio City,2022-10,baseline,8.091409
+Baguio City,2022-10,food_heavy,8.621860
+Baguio City,2022-11,all_items,6.010929
+Baguio City,2022-11,baseline,9.899200
+Baguio City,2022-11,food_heavy,10.893540
+Baguio City,2022-12,all_items,6.478102
+Baguio City,2022-12,baseline,10.393386
+Baguio City,2022-12,food_heavy,11.488014
+Baguio City,2023-01,all_items,7.097361
+Baguio City,2023-01,baseline,11.136702
+Baguio City,2023-01,food_heavy,12.497190
+Baguio City,2023-02,all_items,6.068841
+Baguio City,2023-02,baseline,9.183033
+Baguio City,2023-02,food_heavy,10.169492
+Baguio City,2023-03,all_items,4.320432
+Baguio City,2023-03,baseline,6.391844
+Baguio City,2023-03,food_heavy,7.325684
+Baguio City,2023-04,all_items,3.398927
+Baguio City,2023-04,baseline,5.032496
+Baguio City,2023-04,food_heavy,6.077831
+Baguio City,2023-05,all_items,2.935943
+Baguio City,2023-05,baseline,3.899891
+Baguio City,2023-05,food_heavy,4.894953
+Baguio City,2023-06,all_items,2.745793
+Baguio City,2023-06,baseline,3.290155
+Baguio City,2023-06,food_heavy,4.118404
+Baguio City,2023-07,all_items,2.378855
+Baguio City,2023-07,baseline,2.446209
+Baguio City,2023-07,food_heavy,3.285290
+Baguio City,2023-08,all_items,3.625111
+Baguio City,2023-08,baseline,4.899346
+Baguio City,2023-08,food_heavy,5.868545
+Baguio City,2023-09,all_items,5.179982
+Baguio City,2023-09,baseline,6.324852
+Baguio City,2023-09,food_heavy,7.700444
+Baguio City,2023-10,all_items,4.616725
+Baguio City,2023-10,baseline,5.039509
+Baguio City,2023-10,food_heavy,6.187500
+Baguio City,2023-11,all_items,3.006873
+Baguio City,2023-11,baseline,2.348538
+Baguio City,2023-11,food_heavy,3.064745
+Baguio City,2023-12,all_items,2.142245
+Baguio City,2023-12,baseline,1.353798
+Baguio City,2023-12,food_heavy,1.805274
+Baguio City,2024-01,all_items,1.529312
+Baguio City,2024-01,baseline,0.219432
+Baguio City,2024-01,food_heavy,0.239760
+Baguio City,2024-02,all_items,2.732707
+Baguio City,2024-02,baseline,2.016427
+Baguio City,2024-02,food_heavy,2.327935
+Baguio City,2024-03,all_items,3.623814
+Baguio City,2024-03,baseline,3.166403
+Baguio City,2024-03,food_heavy,3.536184
+Baguio City,2024-04,all_items,4.152249
+Baguio City,2024-04,baseline,3.787942
+Baguio City,2024-04,food_heavy,4.039571
+Baguio City,2024-05,all_items,3.889369
+Baguio City,2024-05,baseline,3.673914
+Baguio City,2024-05,food_heavy,3.902540
+Baguio City,2024-06,all_items,4.051724
+Baguio City,2024-06,baseline,3.862553
+Baguio City,2024-06,food_heavy,3.996704
+Baguio City,2024-07,all_items,4.044750
+Baguio City,2024-07,baseline,3.779639
+Baguio City,2024-07,food_heavy,3.796429
+Baguio City,2024-08,all_items,2.901024
+Baguio City,2024-08,baseline,1.632017
+Baguio City,2024-08,food_heavy,1.451320
+Baguio City,2024-09,all_items,1.502504
+Baguio City,2024-09,baseline,0.388824
+Baguio City,2024-09,food_heavy,-0.176783
+Baguio City,2024-10,all_items,1.582015
+Baguio City,2024-10,baseline,0.768277
+Baguio City,2024-10,food_heavy,0.353149
+Baguio City,2024-11,all_items,2.752294
+Baguio City,2024-11,baseline,2.588008
+Baguio City,2024-11,food_heavy,2.166207
+Baguio City,2024-12,all_items,3.942953
+Baguio City,2024-12,baseline,4.506516
+Baguio City,2024-12,food_heavy,4.423192
+Baguio City,2025-01,all_items,4.435146
+Baguio City,2025-01,baseline,4.938572
+Baguio City,2025-01,food_heavy,4.863464
+Baguio City,2025-02,all_items,3.408146
+Baguio City,2025-02,baseline,3.639145
+Baguio City,2025-02,food_heavy,3.442136
+Baguio City,2025-03,all_items,3.164030
+Baguio City,2025-03,baseline,3.267103
+Baguio City,2025-03,food_heavy,3.077840
+Baguio City,2025-04,all_items,3.239203
+Baguio City,2025-04,baseline,3.121979
+Baguio City,2025-04,food_heavy,2.872425
+Baguio City,2025-05,all_items,3.244592
+Baguio City,2025-05,baseline,3.091159
+Baguio City,2025-05,food_heavy,2.802067
+Baguio City,2025-06,all_items,2.899751
+Baguio City,2025-06,baseline,2.849553
+Baguio City,2025-06,food_heavy,2.733756
+Baguio City,2025-07,all_items,2.977667
+Baguio City,2025-07,baseline,2.931256
+Baguio City,2025-07,food_heavy,2.846975
+Baguio City,2025-08,all_items,4.560531
+Baguio City,2025-08,baseline,4.958644
+Baguio City,2025-08,food_heavy,5.066561
+Baguio City,2025-09,all_items,3.453947
+Baguio City,2025-09,baseline,3.657563
+Baguio City,2025-09,food_heavy,3.974813
+Baguio City,2025-10,all_items,3.114754
+Baguio City,2025-10,baseline,3.160862
+Baguio City,2025-10,food_heavy,3.362659
+Baguio City,2025-11,all_items,2.435065
+Baguio City,2025-11,baseline,2.166249
+Baguio City,2025-11,food_heavy,2.293755
+Baguio City,2025-12,all_items,2.421308
+Baguio City,2025-12,baseline,1.965736
+Baguio City,2025-12,food_heavy,2.060675
+Baguio City,2026-01,all_items,4.006410
+Baguio City,2026-01,baseline,4.350682
+Baguio City,2026-01,food_heavy,4.447824
+Baguio City,2026-02,all_items,4.823151
+Baguio City,2026-02,baseline,4.668868
+Baguio City,2026-02,food_heavy,4.398547
+Baguio City,2026-03,all_items,6.214689
+Baguio City,2026-03,baseline,7.797896
+Baguio City,2026-03,food_heavy,7.513003
+Baguio City,2026-04,all_items,7.401448
+Baguio City,2026-04,baseline,9.762100
+Baguio City,2026-04,food_heavy,9.262469
+Baguio City,2026-05,all_items,7.010475
+Baguio City,2026-05,baseline,8.540744
+Baguio City,2026-05,food_heavy,8.061086
+Baguio City,2026-06,all_items,7.004831
+Baguio City,2026-06,baseline,7.681772
+Baguio City,2026-06,food_heavy,7.115310
+Baguio City,2026-07,all_items,7.228916
+Baguio City,2026-07,baseline,8.016697
+Baguio City,2026-07,food_heavy,7.439446
+Baguio City,2026-08,all_items,6.106265
+Baguio City,2026-08,baseline,6.830937
+Baguio City,2026-08,food_heavy,6.183812
+Baguio City,2026-09,all_items,7.790143
+Baguio City,2026-09,baseline,8.952234
+Baguio City,2026-09,food_heavy,8.289175
+Baguio City,2026-10,all_items,9.300477
+Baguio City,2026-10,baseline,11.332230
+Baguio City,2026-10,food_heavy,10.516361
+Baguio City,2026-11,all_items,8.874802
+Baguio City,2026-11,baseline,10.252674
+Baguio City,2026-11,food_heavy,9.346147
+Pangasinan,2018-01,all_items,
+Pangasinan,2018-01,baseline,
+Pangasinan,2018-01,food_heavy,
+Pangasinan,2018-02,all_items,
+Pangasinan,2018-02,baseline,
+Pangasinan,2018-02,food_heavy,
+Pangasinan,2018-03,all_items,
+Pangasinan,2018-03,baseline,
+Pangasinan,2018-03,food_heavy,
+Pangasinan,2018-04,all_items,
+Pangasinan,2018-04,baseline,
+Pangasinan,2018-04,food_heavy,
+Pangasinan,2018-05,all_items,
+Pangasinan,2018-05,baseline,
+Pangasinan,2018-05,food_heavy,
+Pangasinan,2018-06,all_items,
+Pangasinan,2018-06,baseline,
+Pangasinan,2018-06,food_heavy,
+Pangasinan,2018-07,all_items,
+Pangasinan,2018-07,baseline,
+Pangasinan,2018-07,food_heavy,
+Pangasinan,2018-08,all_items,
+Pangasinan,2018-08,baseline,
+Pangasinan,2018-08,food_heavy,
+Pangasinan,2018-09,all_items,
+Pangasinan,2018-09,baseline,
+Pangasinan,2018-09,food_heavy,
+Pangasinan,2018-10,all_items,
+Pangasinan,2018-10,baseline,
+Pangasinan,2018-10,food_heavy,
+Pangasinan,2018-11,all_items,
+Pangasinan,2018-11,baseline,
+Pangasinan,2018-11,food_heavy,
+Pangasinan,2018-12,all_items,
+Pangasinan,2018-12,baseline,
+Pangasinan,2018-12,food_heavy,
+Pangasinan,2019-01,all_items,5.274043
+Pangasinan,2019-01,baseline,4.441433
+Pangasinan,2019-01,food_heavy,4.537158
+Pangasinan,2019-02,all_items,4.722793
+Pangasinan,2019-02,baseline,4.273990
+Pangasinan,2019-02,food_heavy,4.393900
+Pangasinan,2019-03,all_items,4.081633
+Pangasinan,2019-03,baseline,3.439464
+Pangasinan,2019-03,food_heavy,3.772132
+Pangasinan,2019-04,all_items,3.658537
+Pangasinan,2019-04,baseline,3.104359
+Pangasinan,2019-04,food_heavy,3.392857
+Pangasinan,2019-05,all_items,3.748734
+Pangasinan,2019-05,baseline,3.261034
+Pangasinan,2019-05,food_heavy,3.476275
+Pangasinan,2019-06,all_items,2.811245
+Pangasinan,2019-06,baseline,1.857229
+Pangasinan,2019-06,food_heavy,1.932731
+Pangasinan,2019-07,all_items,2.400000
+Pangasinan,2019-07,baseline,1.512958
+Pangasinan,2019-07,food_heavy,1.576182
+Pangasinan,2019-08,all_items,1.284585
+Pangasinan,2019-08,baseline,-0.044311
+Pangasinan,2019-08,food_heavy,-0.073801
+Pangasinan,2019-09,all_items,-0.387597
+Pangasinan,2019-09,baseline,-1.574538
+Pangasinan,2019-09,food_heavy,-2.180163
+Pangasinan,2019-10,all_items,-0.388350
+Pangasinan,2019-10,baseline,-1.772384
+Pangasinan,2019-10,food_heavy,-2.300503
+Pangasinan,2019-11,all_items,0.685602
+Pangasinan,2019-11,baseline,-0.430402
+Pangasinan,2019-11,food_heavy,-0.584795
+Pangasinan,2019-12,all_items,2.463054
+Pangasinan,2019-12,baseline,2.268431
+Pangasinan,2019-12,food_heavy,2.329039
+Pangasinan,2020-01,all_items,2.750491
+Pangasinan,2020-01,baseline,3.269279
+Pangasinan,2020-01,food_heavy,3.666750
+Pangasinan,2020-02,all_items,2.549020
+Pangasinan,2020-02,baseline,2.658284
+Pangasinan,2020-02,food_heavy,2.550136
+Pangasinan,2020-03,all_items,2.156863
+Pangasinan,2020-03,baseline,1.625494
+Pangasinan,2020-03,food_heavy,1.706231
+Pangasinan,2020-04,all_items,1.470588
+Pangasinan,2020-04,baseline,-0.581481
+Pangasinan,2020-04,food_heavy,-0.394769
+Pangasinan,2020-05,all_items,1.269531
+Pangasinan,2020-05,baseline,-0.851939
+Pangasinan,2020-05,food_heavy,-0.588524
+Pangasinan,2020-06,all_items,1.562500
+Pangasinan,2020-06,baseline,0.098295
+Pangasinan,2020-06,food_heavy,0.492490
+Pangasinan,2020-07,all_items,2.343750
+Pangasinan,2020-07,baseline,2.454501
+Pangasinan,2020-07,food_heavy,2.832512
+Pangasinan,2020-08,all_items,2.536585
+Pangasinan,2020-08,baseline,2.792828
+Pangasinan,2020-08,food_heavy,3.028065
+Pangasinan,2020-09,all_items,2.334630
+Pangasinan,2020-09,baseline,2.240595
+Pangasinan,2020-09,food_heavy,2.547147
+Pangasinan,2020-10,all_items,2.826511
+Pangasinan,2020-10,baseline,2.387840
+Pangasinan,2020-10,food_heavy,2.967869
+Pangasinan,2020-11,all_items,3.891051
+Pangasinan,2020-11,baseline,3.595638
+Pangasinan,2020-11,food_heavy,4.117647
+Pangasinan,2020-12,all_items,3.269231
+Pangasinan,2020-12,baseline,3.327172
+Pangasinan,2020-12,food_heavy,3.825666
+Pangasinan,2021-01,all_items,2.772467
+Pangasinan,2021-01,baseline,2.895118
+Pangasinan,2021-01,food_heavy,3.200192
+Pangasinan,2021-02,all_items,4.302103
+Pangasinan,2021-02,baseline,4.040891
+Pangasinan,2021-02,food_heavy,5.263158
+Pangasinan,2021-03,all_items,4.318618
+Pangasinan,2021-03,baseline,4.847100
+Pangasinan,2021-03,food_heavy,5.664965
+Pangasinan,2021-04,all_items,5.410628
+Pangasinan,2021-04,baseline,7.340768
+Pangasinan,2021-04,food_heavy,8.050533
+Pangasinan,2021-05,all_items,4.821601
+Pangasinan,2021-05,baseline,6.864198
+Pangasinan,2021-05,food_heavy,7.252097
+Pangasinan,2021-06,all_items,4.038462
+Pangasinan,2021-06,baseline,5.867334
+Pangasinan,2021-06,food_heavy,6.052438
+Pangasinan,2021-07,all_items,4.198473
+Pangasinan,2021-07,baseline,4.810601
+Pangasinan,2021-07,food_heavy,4.934132
+Pangasinan,2021-08,all_items,4.567079
+Pangasinan,2021-08,baseline,5.342853
+Pangasinan,2021-08,food_heavy,5.567503
+Pangasinan,2021-09,all_items,4.752852
+Pangasinan,2021-09,baseline,5.253840
+Pangasinan,2021-09,food_heavy,5.732028
+Pangasinan,2021-10,all_items,4.549763
+Pangasinan,2021-10,baseline,5.928551
+Pangasinan,2021-10,food_heavy,6.050500
+Pangasinan,2021-11,all_items,3.651685
+Pangasinan,2021-11,baseline,5.623518
+Pangasinan,2021-11,food_heavy,5.508475
+Pangasinan,2021-12,all_items,3.165736
+Pangasinan,2021-12,baseline,4.627625
+Pangasinan,2021-12,food_heavy,4.174440
+Pangasinan,2022-01,all_items,3.255814
+Pangasinan,2022-01,baseline,4.763023
+Pangasinan,2022-01,food_heavy,4.569830
+Pangasinan,2022-02,all_items,2.383135
+Pangasinan,2022-02,baseline,4.820171
+Pangasinan,2022-02,food_heavy,3.899083
+Pangasinan,2022-03,all_items,4.047838
+Pangasinan,2022-03,baseline,7.289252
+Pangasinan,2022-03,food_heavy,6.396687
+Pangasinan,2022-04,all_items,4.307974
+Pangasinan,2022-04,baseline,8.007019
+Pangasinan,2022-04,food_heavy,7.290234
+Pangasinan,2022-05,all_items,5.243790
+Pangasinan,2022-05,baseline,8.918669
+Pangasinan,2022-05,food_heavy,8.463661
+Pangasinan,2022-06,all_items,6.469501
+Pangasinan,2022-06,baseline,10.416473
+Pangasinan,2022-06,food_heavy,10.212569
+Pangasinan,2022-07,all_items,6.043956
+Pangasinan,2022-07,baseline,9.720123
+Pangasinan,2022-07,food_heavy,9.586852
+Pangasinan,2022-08,all_items,6.460419
+Pangasinan,2022-08,baseline,9.434134
+Pangasinan,2022-08,food_heavy,8.827524
+Pangasinan,2022-09,all_items,6.442831
+Pangasinan,2022-09,baseline,9.364913
+Pangasinan,2022-09,food_heavy,8.628868
+Pangasinan,2022-10,all_items,7.524932
+Pangasinan,2022-10,baseline,9.746835
+Pangasinan,2022-10,food_heavy,9.119497
+Pangasinan,2022-11,all_items,7.859079
+Pangasinan,2022-11,baseline,9.750404
+Pangasinan,2022-11,food_heavy,9.147702
+Pangasinan,2022-12,all_items,8.483755
+Pangasinan,2022-12,baseline,10.479190
+Pangasinan,2022-12,food_heavy,10.141034
+Pangasinan,2023-01,all_items,10.180180
+Pangasinan,2023-01,baseline,11.500695
+Pangasinan,2023-01,food_heavy,11.215162
+Pangasinan,2023-02,all_items,9.310654
+Pangasinan,2023-02,baseline,9.449063
+Pangasinan,2023-02,food_heavy,9.514349
+Pangasinan,2023-03,all_items,7.692308
+Pangasinan,2023-03,baseline,6.331576
+Pangasinan,2023-03,food_heavy,6.812284
+Pangasinan,2023-04,all_items,6.942004
+Pangasinan,2023-04,baseline,5.190252
+Pangasinan,2023-04,food_heavy,5.341880
+Pangasinan,2023-05,all_items,6.118881
+Pangasinan,2023-05,baseline,3.576580
+Pangasinan,2023-05,food_heavy,3.922816
+Pangasinan,2023-06,all_items,5.121528
+Pangasinan,2023-06,baseline,1.684308
+Pangasinan,2023-06,food_heavy,2.159329
+Pangasinan,2023-07,all_items,4.576857
+Pangasinan,2023-07,baseline,0.789045
+Pangasinan,2023-07,food_heavy,1.395543
+Pangasinan,2023-08,all_items,4.871795
+Pangasinan,2023-08,baseline,1.700058
+Pangasinan,2023-08,food_heavy,3.348586
+Pangasinan,2023-09,all_items,5.967604
+Pangasinan,2023-09,baseline,3.250613
+Pangasinan,2023-09,food_heavy,5.281763
+Pangasinan,2023-10,all_items,4.974705
+Pangasinan,2023-10,baseline,2.817598
+Pangasinan,2023-10,food_heavy,4.322767
+Pangasinan,2023-11,all_items,3.852596
+Pangasinan,2023-11,baseline,1.701571
+Pangasinan,2023-11,food_heavy,2.902698
+Pangasinan,2023-12,all_items,2.745424
+Pangasinan,2023-12,baseline,0.333958
+Pangasinan,2023-12,food_heavy,1.422764
+Pangasinan,2024-01,all_items,2.125920
+Pangasinan,2024-01,baseline,0.168892
+Pangasinan,2024-01,food_heavy,1.162791
+Pangasinan,2024-02,all_items,2.375102
+Pangasinan,2024-02,baseline,0.294914
+Pangasinan,2024-02,food_heavy,1.753679
+Pangasinan,2024-03,all_items,2.463054
+Pangasinan,2024-03,baseline,0.666585
+Pangasinan,2024-03,food_heavy,1.862725
+Pangasinan,2024-04,all_items,2.547247
+Pangasinan,2024-04,baseline,0.975451
+Pangasinan,2024-04,food_heavy,2.231237
+Pangasinan,2024-05,all_items,2.553542
+Pangasinan,2024-05,baseline,1.101872
+Pangasinan,2024-05,food_heavy,2.305652
+Pangasinan,2024-06,all_items,2.725021
+Pangasinan,2024-06,baseline,1.805114
+Pangasinan,2024-06,food_heavy,2.688282
+Pangasinan,2024-07,all_items,3.055326
+Pangasinan,2024-07,baseline,2.311325
+Pangasinan,2024-07,food_heavy,3.245686
+Pangasinan,2024-08,all_items,1.874491
+Pangasinan,2024-08,baseline,0.788818
+Pangasinan,2024-08,food_heavy,1.026363
+Pangasinan,2024-09,all_items,0.804505
+Pangasinan,2024-09,baseline,-0.515319
+Pangasinan,2024-09,food_heavy,-0.908552
+Pangasinan,2024-10,all_items,1.526104
+Pangasinan,2024-10,baseline,-0.184295
+Pangasinan,2024-10,food_heavy,0.039463
+Pangasinan,2024-11,all_items,1.451613
+Pangasinan,2024-11,baseline,-0.446429
+Pangasinan,2024-11,food_heavy,0.099325
+Pangasinan,2024-12,all_items,2.753036
+Pangasinan,2024-12,baseline,1.859068
+Pangasinan,2024-12,food_heavy,2.324649
+Pangasinan,2025-01,all_items,2.562050
+Pangasinan,2025-01,baseline,1.441188
+Pangasinan,2025-01,food_heavy,2.160127
+Pangasinan,2025-02,all_items,2.320000
+Pangasinan,2025-02,baseline,1.510513
+Pangasinan,2025-02,food_heavy,1.763074
+Pangasinan,2025-03,all_items,2.323718
+Pangasinan,2025-03,baseline,1.566601
+Pangasinan,2025-03,food_heavy,1.828662
+Pangasinan,2025-04,all_items,1.842949
+Pangasinan,2025-04,baseline,0.487039
+Pangasinan,2025-04,food_heavy,0.773810
+Pangasinan,2025-05,all_items,2.570281
+Pangasinan,2025-05,baseline,1.648975
+Pangasinan,2025-05,food_heavy,1.416035
+Pangasinan,2025-06,all_items,3.054662
+Pangasinan,2025-06,baseline,2.235657
+Pangasinan,2025-06,food_heavy,2.018385
+Pangasinan,2025-07,all_items,3.285256
+Pangasinan,2025-07,baseline,2.485830
+Pangasinan,2025-07,food_heavy,2.188619
+Pangasinan,2025-08,all_items,4.080000
+Pangasinan,2025-08,baseline,3.738848
+Pangasinan,2025-08,food_heavy,3.466135
+Pangasinan,2025-09,all_items,3.750998
+Pangasinan,2025-09,baseline,3.403343
+Pangasinan,2025-09,food_heavy,3.408411
+Pangasinan,2025-10,all_items,2.452532
+Pangasinan,2025-10,baseline,1.862407
+Pangasinan,2025-10,food_heavy,1.696252
+Pangasinan,2025-11,all_items,2.941176
+Pangasinan,2025-11,baseline,2.585545
+Pangasinan,2025-11,food_heavy,2.302044
+Pangasinan,2025-12,all_items,3.073286
+Pangasinan,2025-12,baseline,2.135969
+Pangasinan,2025-12,food_heavy,2.193498
+Pangasinan,2026-01,all_items,2.419984
+Pangasinan,2026-01,baseline,1.915390
+Pangasinan,2026-01,food_heavy,1.707081
+Pangasinan,2026-02,all_items,1.641908
+Pangasinan,2026-02,baseline,0.841236
+Pangasinan,2026-02,food_heavy,0.506132
+Pangasinan,2026-03,all_items,3.680501
+Pangasinan,2026-03,baseline,5.120254
+Pangasinan,2026-03,food_heavy,4.723795
+Pangasinan,2026-04,all_items,7.395751
+Pangasinan,2026-04,baseline,12.409373
+Pangasinan,2026-04,food_heavy,11.734593
+Pangasinan,2026-05,all_items,5.559906
+Pangasinan,2026-05,baseline,8.581450
+Pangasinan,2026-05,food_heavy,8.397247
+Pangasinan,2026-06,all_items,4.680187
+Pangasinan,2026-06,baseline,6.865897
+Pangasinan,2026-06,food_heavy,6.816846
+Pangasinan,2026-07,all_items,4.577192
+Pangasinan,2026-07,baseline,6.581338
+Pangasinan,2026-07,food_heavy,6.425234
+Pangasinan,2026-08,all_items,3.305150
+Pangasinan,2026-08,baseline,5.535142
+Pangasinan,2026-08,food_heavy,5.313824
+Pangasinan,2026-09,all_items,5.307692
+Pangasinan,2026-09,baseline,7.772386
+Pangasinan,2026-09,food_heavy,8.018504
+Pangasinan,2026-10,all_items,7.027027
+Pangasinan,2026-10,baseline,11.466625
+Pangasinan,2026-10,food_heavy,11.326610
+Pangasinan,2026-11,all_items,6.332046
+Pangasinan,2026-11,baseline,10.050014
+Pangasinan,2026-11,food_heavy,9.815713

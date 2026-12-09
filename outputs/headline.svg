@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="543" viewBox="0 0 1000 543" role="img" aria-labelledby="title desc">
+<title id="title">All-items inflation in Baguio and Pangasinan</title><desc id="desc">Percent change from the same month one year earlier, using each place’s official all-items CPI. Nov 2026: Baguio City 8.87%, Pangasinan 6.33%. A higher line means faster price growth, not a higher cost of living. Source: Philippine Statistics Authority, OpenSTAT. Lines break where observations are missing.</desc>
+<rect width="1000" height="543" rx="10" fill="#FAF9F4"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="41" y="33" font-size="13" fill="#48605F" font-weight="bold" letter-spacing="1.4">PHILIPPINE INFLATION LAB   /   01   PRICE CHANGE</text>
+<text x="40" y="74" font-size="34" fill="#172E34" font-weight="bold">All-items inflation in Baguio and Pangasinan</text>
+<text x="42" y="103" font-size="17" fill="#263841" >Percent change from the same month one year earlier, using each place’s official all-items CPI.</text>
+<path d="M43 131h31" stroke="#116365" stroke-width="3.5" />
+<text x="84" y="136" font-size="16" fill="#23363D" >Baguio City</text>
+<path d="M287 131h31" stroke="#A54A25" stroke-width="3.5" stroke-dasharray="7 5"/>
+<text x="328" y="136" font-size="16" fill="#23363D" >Pangasinan</text>
+<path d="M73 413.00H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="417" font-size="13" fill="#4D6161" text-anchor="end">-2</text>
+<path d="M73 376.43H956" stroke="#748787" stroke-width="1.5"/>
+<text x="63" y="380.429" font-size="13" fill="#4D6161" text-anchor="end">0</text>
+<path d="M73 339.86H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="343.857" font-size="13" fill="#4D6161" text-anchor="end">2</text>
+<path d="M73 303.29H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="307.286" font-size="13" fill="#4D6161" text-anchor="end">4</text>
+<path d="M73 266.71H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="270.714" font-size="13" fill="#4D6161" text-anchor="end">6</text>
+<path d="M73 230.14H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="234.143" font-size="13" fill="#4D6161" text-anchor="end">8</text>
+<path d="M73 193.57H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="197.571" font-size="13" fill="#4D6161" text-anchor="end">10</text>
+<path d="M73 157.00H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="161" font-size="13" fill="#4D6161" text-anchor="end">12</text>
+<path d="M73.00 413v5" stroke="#849490"/>
+<text x="73" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2019</text>
+<path d="M185.72 413v5" stroke="#849490"/>
+<text x="185.723" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2020</text>
+<path d="M298.45 413v5" stroke="#849490"/>
+<text x="298.447" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2021</text>
+<path d="M411.17 413v5" stroke="#849490"/>
+<text x="411.17" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2022</text>
+<path d="M523.89 413v5" stroke="#849490"/>
+<text x="523.894" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2023</text>
+<path d="M636.62 413v5" stroke="#849490"/>
+<text x="636.617" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2024</text>
+<path d="M749.34 413v5" stroke="#849490"/>
+<text x="749.34" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2025</text>
+<path d="M862.06 413v5" stroke="#849490"/>
+<text x="862.064" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2026</text>
+<polyline points="73.00,310.72 82.39,324.24 91.79,337.64 101.18,326.56 110.57,328.60 119.97,347.14 129.36,349.03 138.76,356.45 148.15,374.64 157.54,369.25 166.94,356.67 176.33,327.40 185.72,322.06 195.12,322.06 204.51,325.79 213.90,329.68 223.30,345.95 232.69,338.60 242.09,329.63 251.48,335.12 260.87,344.19 270.27,349.62 279.66,348.00 289.05,335.75 298.45,334.19 307.84,328.91 317.23,332.43 326.63,341.36 336.02,334.11 345.41,328.77 354.81,325.54 364.20,307.92 373.60,288.43 382.99,281.30 392.38,283.69 401.78,308.96 411.17,314.50 420.56,311.24 429.96,295.66 439.35,281.82 448.74,267.85 458.14,262.90 467.53,267.16 476.93,290.08 486.32,292.47 495.71,282.66 505.11,266.51 514.50,257.97 523.89,246.65 533.29,265.46 542.68,297.43 552.07,314.28 561.47,322.74 570.86,326.22 580.26,332.93 589.65,310.14 599.04,281.71 608.44,292.01 617.83,321.45 627.22,337.26 636.62,348.46 646.01,326.46 655.40,310.16 664.80,300.50 674.19,305.31 683.59,302.34 692.98,302.47 702.37,323.38 711.77,348.95 721.16,347.50 730.55,326.10 739.95,304.33 749.34,295.33 758.73,314.11 768.13,318.57 777.52,317.20 786.91,317.10 796.31,323.40 805.70,321.98 815.10,293.04 824.49,313.27 833.88,319.47 843.28,331.90 852.67,332.15 862.06,303.17 871.46,288.23 880.85,262.79 890.24,241.09 899.64,248.24 909.03,248.34 918.43,244.24 927.82,264.77 937.21,233.98 946.61,206.36 956.00,214.15" stroke="#116365" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="73.00,279.99 82.39,290.07 91.79,301.79 101.18,309.53 110.57,307.88 119.97,325.02 129.36,332.54 138.76,352.94 148.15,383.52 157.54,383.53 166.94,363.89 176.33,331.39 185.72,326.13 195.12,329.82 204.51,336.99 213.90,349.54 223.30,353.21 232.69,347.86 242.09,333.57 251.48,330.05 260.87,333.74 270.27,324.74 279.66,305.28 289.05,316.65 298.45,325.73 307.84,297.76 317.23,297.46 326.63,277.49 336.02,288.26 345.41,302.58 354.81,299.66 364.20,292.92 373.60,289.52 382.99,293.23 392.38,309.65 401.78,318.54 411.17,316.89 420.56,332.85 429.96,302.41 439.35,297.65 448.74,280.54 458.14,258.13 467.53,265.91 476.93,258.30 486.32,258.62 495.71,238.83 505.11,232.72 514.50,221.30 523.89,190.28 533.29,206.18 542.68,235.77 552.07,249.49 561.47,264.54 570.86,282.78 580.26,292.74 589.65,287.34 599.04,267.31 608.44,285.46 617.83,305.98 627.22,326.23 636.62,337.55 646.01,333.00 655.40,331.39 664.80,329.85 674.19,329.74 683.59,326.60 692.98,320.56 702.37,342.15 711.77,361.72 721.16,348.52 730.55,349.88 739.95,326.09 749.34,329.58 758.73,334.01 768.13,333.94 777.52,342.73 786.91,329.43 796.31,320.57 805.70,316.36 815.10,301.82 824.49,307.84 833.88,331.58 843.28,322.65 852.67,320.23 862.06,332.18 871.46,346.41 880.85,309.13 890.24,241.19 899.64,274.76 909.03,290.85 918.43,292.73 927.82,315.99 937.21,279.37 946.61,247.93 956.00,260.64" stroke="#A54A25" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M41 457H957" stroke="#CCD5D0"/>
+<text x="42" y="481" font-size="16" fill="#213C3E" font-weight="bold">Nov 2026: Baguio City 8.87%, Pangasinan 6.33%.</text>
+<text x="42" y="506" font-size="14" fill="#485B5E" >A higher line means faster price growth, not a higher cost of living.</text>
+<text x="42" y="527" font-size="13" fill="#485B5E" >Source: Philippine Statistics Authority, OpenSTAT. Lines break where observations are missing.</text>
+</g></svg>

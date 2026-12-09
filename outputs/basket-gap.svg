@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="543" viewBox="0 0 1000 543" role="img" aria-labelledby="title desc">
+<title id="title">How food spending changes the inflation gap</title><desc id="desc">Baguio City minus Pangasinan, in percentage points. Above zero means faster inflation in Baguio. Nov 2026: Baseline basket +0.20 pp, Food-heavy basket -0.47 pp. Weights (food / transport / housing): baseline 40 / 25 / 35%; food-heavy 50 / 25 / 25%. Illustrative baskets from PSA OpenSTAT group CPIs, not official inflation. Missing comparisons are not connected.</desc>
+<rect width="1000" height="543" rx="10" fill="#FAF9F4"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="41" y="33" font-size="13" fill="#48605F" font-weight="bold" letter-spacing="1.4">PHILIPPINE INFLATION LAB   /   02   WEIGHT SENSITIVITY</text>
+<text x="40" y="74" font-size="34" fill="#172E34" font-weight="bold">How food spending changes the inflation gap</text>
+<text x="42" y="103" font-size="17" fill="#263841" >Baguio City minus Pangasinan, in percentage points. Above zero means faster inflation in Baguio.</text>
+<path d="M43 131h31" stroke="#116365" stroke-width="3.5" />
+<text x="84" y="136" font-size="16" fill="#23363D" >Baseline basket</text>
+<path d="M287 131h31" stroke="#A54A25" stroke-width="3.5" stroke-dasharray="7 5"/>
+<text x="328" y="136" font-size="16" fill="#23363D" >Food-heavy basket</text>
+<path d="M73 413.00H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="417" font-size="13" fill="#4D6161" text-anchor="end">-6</text>
+<path d="M73 361.80H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="365.8" font-size="13" fill="#4D6161" text-anchor="end">-4</text>
+<path d="M73 310.60H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="314.6" font-size="13" fill="#4D6161" text-anchor="end">-2</text>
+<path d="M73 259.40H956" stroke="#748787" stroke-width="1.5"/>
+<text x="63" y="263.4" font-size="13" fill="#4D6161" text-anchor="end">0</text>
+<path d="M73 208.20H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="212.2" font-size="13" fill="#4D6161" text-anchor="end">2</text>
+<path d="M73 157.00H956" stroke="#D9DEDB" stroke-width="1"/>
+<text x="63" y="161" font-size="13" fill="#4D6161" text-anchor="end">4</text>
+<path d="M73.00 413v5" stroke="#849490"/>
+<text x="73" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2019</text>
+<path d="M185.72 413v5" stroke="#849490"/>
+<text x="185.723" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2020</text>
+<path d="M298.45 413v5" stroke="#849490"/>
+<text x="298.447" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2021</text>
+<path d="M411.17 413v5" stroke="#849490"/>
+<text x="411.17" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2022</text>
+<path d="M523.89 413v5" stroke="#849490"/>
+<text x="523.894" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2023</text>
+<path d="M636.62 413v5" stroke="#849490"/>
+<text x="636.617" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2024</text>
+<path d="M749.34 413v5" stroke="#849490"/>
+<text x="749.34" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2025</text>
+<path d="M862.06 413v5" stroke="#849490"/>
+<text x="862.064" y="436" font-size="13" fill="#4D6161" text-anchor="middle">2026</text>
+<polyline points="73.00,318.53 82.39,332.37 91.79,326.04 101.18,299.31 110.57,304.38 119.97,298.51 129.36,274.90 138.76,258.27 148.15,249.13 157.54,230.34 166.94,239.80 176.33,246.01 185.72,261.01 195.12,254.44 204.51,240.01 213.90,194.13 223.30,224.19 232.69,226.12 242.09,268.31 251.48,277.41 260.87,291.81 270.27,308.41 279.66,324.54 289.05,288.18 298.45,265.68 307.84,284.13 317.23,307.67 326.63,387.83 336.02,357.65 345.41,326.31 354.81,291.01 364.20,267.94 373.60,215.42 382.99,205.07 392.38,210.49 401.78,244.51 411.17,256.57 420.56,243.49 429.96,269.13 439.35,254.43 448.74,243.08 458.14,268.25 467.53,251.50 476.93,299.20 486.32,308.14 495.71,301.78 505.11,255.59 514.50,261.60 523.89,268.72 533.29,266.21 542.68,257.86 552.07,263.44 561.47,251.12 570.86,218.29 580.26,216.98 589.65,177.50 599.04,180.70 608.44,202.52 617.83,242.84 627.22,233.29 636.62,258.11 646.01,215.33 655.40,195.40 664.80,187.40 674.19,193.56 683.59,206.73 692.98,221.81 702.37,237.81 711.77,236.25 721.16,235.01 730.55,181.72 739.95,191.63 749.34,169.87 758.73,204.91 768.13,215.87 777.52,191.95 786.91,222.48 796.31,243.68 805.70,248.00 815.10,228.17 824.49,252.89 833.88,226.16 843.28,270.13 852.67,263.76 862.06,197.06 871.46,161.41 880.85,190.85 890.24,327.17 899.64,260.44 909.03,238.51 918.43,222.65 927.82,226.23 937.21,229.20 946.61,262.84 956.00,254.21" stroke="#116365" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<polyline points="73.00,338.89 82.39,358.91 91.79,349.52 101.18,323.70 110.57,329.15 119.97,313.99 129.36,290.13 138.76,267.70 148.15,242.36 157.54,219.33 166.94,236.84 176.33,244.20 185.72,270.00 195.12,245.27 204.51,236.83 213.90,180.93 223.30,220.14 232.69,231.68 242.09,273.12 251.48,279.38 260.87,302.38 270.27,327.79 279.66,334.55 289.05,292.79 298.45,255.68 307.84,300.83 317.23,318.53 326.63,408.25 336.02,365.59 345.41,328.00 354.81,287.64 364.20,264.36 373.60,209.12 382.99,189.99 392.38,192.33 401.78,223.23 411.17,245.12 420.56,209.98 429.96,233.89 439.35,222.05 448.74,211.81 458.14,238.57 467.53,226.26 476.93,264.63 486.32,277.49 495.71,272.14 505.11,214.71 514.50,224.92 523.89,226.58 533.29,242.63 542.68,246.26 552.07,240.56 561.47,234.51 570.86,209.25 580.26,211.02 589.65,194.89 599.04,197.48 608.44,211.66 617.83,255.25 627.22,249.61 636.62,283.03 646.01,244.70 655.40,216.56 664.80,213.11 674.19,218.52 683.59,225.90 692.98,245.30 702.37,248.52 711.77,240.67 721.16,251.37 730.55,206.49 739.95,205.68 749.34,190.19 758.73,216.42 768.13,227.42 777.52,205.68 786.91,223.92 796.31,241.09 805.70,242.55 815.10,218.43 824.49,244.90 833.88,216.74 843.28,259.61 852.67,262.80 862.06,189.24 871.46,159.75 880.85,188.00 890.24,322.69 899.64,268.01 909.03,251.76 918.43,233.44 927.82,237.13 937.21,252.47 946.61,280.14 956.00,271.42" stroke="#A54A25" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5"/>
+<path d="M41 457H957" stroke="#CCD5D0"/>
+<text x="42" y="481" font-size="16" fill="#213C3E" font-weight="bold">Nov 2026: Baseline basket +0.20 pp, Food-heavy basket -0.47 pp.</text>
+<text x="42" y="506" font-size="14" fill="#485B5E" >Weights (food / transport / housing): baseline 40 / 25 / 35%; food-heavy 50 / 25 / 25%.</text>
+<text x="42" y="527" font-size="13" fill="#485B5E" >Illustrative baskets from PSA OpenSTAT group CPIs, not official inflation. Missing comparisons are not connected.</text>
+</g></svg>

@@ -1,0 +1,857 @@
+location,month,category,cpi
+Baguio City,2018-01,all_items,97.4
+Baguio City,2018-01,food,98.5
+Baguio City,2018-01,housing,96.7
+Baguio City,2018-01,transport,97.3
+Baguio City,2018-02,all_items,98.1
+Baguio City,2018-02,food,99.5
+Baguio City,2018-02,housing,96.8
+Baguio City,2018-02,transport,98.7
+Baguio City,2018-03,all_items,99.0
+Baguio City,2018-03,food,99.4
+Baguio City,2018-03,housing,99.5
+Baguio City,2018-03,transport,98.7
+Baguio City,2018-04,all_items,99.0
+Baguio City,2018-04,food,99.2
+Baguio City,2018-04,housing,99.4
+Baguio City,2018-04,transport,99.4
+Baguio City,2018-05,all_items,99.4
+Baguio City,2018-05,food,99.7
+Baguio City,2018-05,housing,99.4
+Baguio City,2018-05,transport,100.3
+Baguio City,2018-06,all_items,99.9
+Baguio City,2018-06,food,99.9
+Baguio City,2018-06,housing,99.7
+Baguio City,2018-06,transport,101.2
+Baguio City,2018-07,all_items,100.1
+Baguio City,2018-07,food,99.8
+Baguio City,2018-07,housing,99.5
+Baguio City,2018-07,transport,100.0
+Baguio City,2018-08,all_items,100.7
+Baguio City,2018-08,food,100.3
+Baguio City,2018-08,housing,100.4
+Baguio City,2018-08,transport,101.0
+Baguio City,2018-09,all_items,102.0
+Baguio City,2018-09,food,102.9
+Baguio City,2018-09,housing,102.1
+Baguio City,2018-09,transport,101.5
+Baguio City,2018-10,all_items,101.9
+Baguio City,2018-10,food,101.8
+Baguio City,2018-10,housing,101.8
+Baguio City,2018-10,transport,102.7
+Baguio City,2018-11,all_items,101.8
+Baguio City,2018-11,food,100.5
+Baguio City,2018-11,housing,102.8
+Baguio City,2018-11,transport,101.1
+Baguio City,2018-12,all_items,100.7
+Baguio City,2018-12,food,98.4
+Baguio City,2018-12,housing,102.0
+Baguio City,2018-12,transport,98.1
+Baguio City,2019-01,all_items,100.9
+Baguio City,2019-01,food,97.9
+Baguio City,2019-01,housing,102.9
+Baguio City,2019-01,transport,97.9
+Baguio City,2019-02,all_items,100.9
+Baguio City,2019-02,food,96.9
+Baguio City,2019-02,housing,103.2
+Baguio City,2019-02,transport,99.5
+Baguio City,2019-03,all_items,101.1
+Baguio City,2019-03,food,97.1
+Baguio City,2019-03,housing,103.0
+Baguio City,2019-03,transport,100.8
+Baguio City,2019-04,all_items,101.7
+Baguio City,2019-04,food,97.4
+Baguio City,2019-04,housing,104.2
+Baguio City,2019-04,transport,101.7
+Baguio City,2019-05,all_items,102.0
+Baguio City,2019-05,food,97.6
+Baguio City,2019-05,housing,104.8
+Baguio City,2019-05,transport,102.1
+Baguio City,2019-06,all_items,101.5
+Baguio City,2019-06,food,98.0
+Baguio City,2019-06,housing,103.1
+Baguio City,2019-06,transport,100.8
+Baguio City,2019-07,all_items,101.6
+Baguio City,2019-07,food,98.2
+Baguio City,2019-07,housing,103.2
+Baguio City,2019-07,transport,101.0
+Baguio City,2019-08,all_items,101.8
+Baguio City,2019-08,food,98.5
+Baguio City,2019-08,housing,102.6
+Baguio City,2019-08,transport,100.8
+Baguio City,2019-09,all_items,102.1
+Baguio City,2019-09,food,99.8
+Baguio City,2019-09,housing,102.5
+Baguio City,2019-09,transport,101.1
+Baguio City,2019-10,all_items,102.3
+Baguio City,2019-10,food,101.0
+Baguio City,2019-10,housing,102.0
+Baguio City,2019-10,transport,101.1
+Baguio City,2019-11,all_items,102.9
+Baguio City,2019-11,food,101.2
+Baguio City,2019-11,housing,103.9
+Baguio City,2019-11,transport,99.8
+Baguio City,2019-12,all_items,103.4
+Baguio City,2019-12,food,102.1
+Baguio City,2019-12,housing,104.5
+Baguio City,2019-12,transport,99.8
+Baguio City,2020-01,all_items,103.9
+Baguio City,2020-01,food,101.5
+Baguio City,2020-01,housing,106.2
+Baguio City,2020-01,transport,100.3
+Baguio City,2020-02,all_items,103.9
+Baguio City,2020-02,food,101.9
+Baguio City,2020-02,housing,105.9
+Baguio City,2020-02,transport,99.1
+Baguio City,2020-03,all_items,103.9
+Baguio City,2020-03,food,101.9
+Baguio City,2020-03,housing,105.9
+Baguio City,2020-03,transport,98.6
+Baguio City,2020-04,all_items,104.3
+Baguio City,2020-04,food,105.3
+Baguio City,2020-04,housing,105.2
+Baguio City,2020-04,transport,95.6
+Baguio City,2020-05,all_items,103.7
+Baguio City,2020-05,food,102.5
+Baguio City,2020-05,housing,105.5
+Baguio City,2020-05,transport,95.4
+Baguio City,2020-06,all_items,103.6
+Baguio City,2020-06,food,101.7
+Baguio City,2020-06,housing,105.1
+Baguio City,2020-06,transport,97.7
+Baguio City,2020-07,all_items,104.2
+Baguio City,2020-07,food,102.5
+Baguio City,2020-07,housing,105.7
+Baguio City,2020-07,transport,99.1
+Baguio City,2020-08,all_items,104.1
+Baguio City,2020-08,food,102.5
+Baguio City,2020-08,housing,105.1
+Baguio City,2020-08,transport,99.3
+Baguio City,2020-09,all_items,103.9
+Baguio City,2020-09,food,101.4
+Baguio City,2020-09,housing,105.2
+Baguio City,2020-09,transport,98.7
+Baguio City,2020-10,all_items,103.8
+Baguio City,2020-10,food,101.8
+Baguio City,2020-10,housing,104.6
+Baguio City,2020-10,transport,98.1
+Baguio City,2020-11,all_items,104.5
+Baguio City,2020-11,food,103.7
+Baguio City,2020-11,housing,105.1
+Baguio City,2020-11,transport,98.4
+Baguio City,2020-12,all_items,105.7
+Baguio City,2020-12,food,106.8
+Baguio City,2020-12,housing,106.0
+Baguio City,2020-12,transport,99.2
+Baguio City,2021-01,all_items,106.3
+Baguio City,2021-01,food,108.7
+Baguio City,2021-01,housing,106.4
+Baguio City,2021-01,transport,99.4
+Baguio City,2021-02,all_items,106.6
+Baguio City,2021-02,food,108.6
+Baguio City,2021-02,housing,106.9
+Baguio City,2021-02,transport,99.6
+Baguio City,2021-03,all_items,106.4
+Baguio City,2021-03,food,107.1
+Baguio City,2021-03,housing,107.2
+Baguio City,2021-03,transport,100.6
+Baguio City,2021-04,all_items,106.3
+Baguio City,2021-04,food,106.4
+Baguio City,2021-04,housing,107.2
+Baguio City,2021-04,transport,100.6
+Baguio City,2021-05,all_items,106.1
+Baguio City,2021-05,food,105.0
+Baguio City,2021-05,housing,107.3
+Baguio City,2021-05,transport,101.2
+Baguio City,2021-06,all_items,106.3
+Baguio City,2021-06,food,105.2
+Baguio City,2021-06,housing,107.5
+Baguio City,2021-06,transport,102.0
+Baguio City,2021-07,all_items,107.1
+Baguio City,2021-07,food,107.2
+Baguio City,2021-07,housing,107.9
+Baguio City,2021-07,transport,103.2
+Baguio City,2021-08,all_items,108.0
+Baguio City,2021-08,food,109.7
+Baguio City,2021-08,housing,108.7
+Baguio City,2021-08,transport,103.3
+Baguio City,2021-09,all_items,108.9
+Baguio City,2021-09,food,112.6
+Baguio City,2021-09,housing,109.3
+Baguio City,2021-09,transport,103.5
+Baguio City,2021-10,all_items,109.2
+Baguio City,2021-10,food,113.4
+Baguio City,2021-10,housing,109.2
+Baguio City,2021-10,transport,105.9
+Baguio City,2021-11,all_items,109.8
+Baguio City,2021-11,food,114.0
+Baguio City,2021-11,housing,109.4
+Baguio City,2021-11,transport,106.9
+Baguio City,2021-12,all_items,109.6
+Baguio City,2021-12,food,113.8
+Baguio City,2021-12,housing,109.0
+Baguio City,2021-12,transport,105.6
+Baguio City,2022-01,all_items,109.9
+Baguio City,2022-01,food,114.3
+Baguio City,2022-01,housing,109.2
+Baguio City,2022-01,transport,107.1
+Baguio City,2022-02,all_items,110.4
+Baguio City,2022-02,food,115.2
+Baguio City,2022-02,housing,109.3
+Baguio City,2022-02,transport,108.7
+Baguio City,2022-03,all_items,111.1
+Baguio City,2022-03,food,115.4
+Baguio City,2022-03,housing,110.4
+Baguio City,2022-03,transport,112.0
+Baguio City,2022-04,all_items,111.8
+Baguio City,2022-04,food,115.9
+Baguio City,2022-04,housing,111.0
+Baguio City,2022-04,transport,114.6
+Baguio City,2022-05,all_items,112.4
+Baguio City,2022-05,food,116.9
+Baguio City,2022-05,housing,111.4
+Baguio City,2022-05,transport,116.5
+Baguio City,2022-06,all_items,112.9
+Baguio City,2022-06,food,118.1
+Baguio City,2022-06,housing,110.6
+Baguio City,2022-06,transport,119.4
+Baguio City,2022-07,all_items,113.5
+Baguio City,2022-07,food,118.5
+Baguio City,2022-07,housing,110.2
+Baguio City,2022-07,transport,124.6
+Baguio City,2022-08,all_items,113.1
+Baguio City,2022-08,food,118.9
+Baguio City,2022-08,housing,109.8
+Baguio City,2022-08,transport,121.0
+Baguio City,2022-09,all_items,113.9
+Baguio City,2022-09,food,119.9
+Baguio City,2022-09,housing,111.3
+Baguio City,2022-09,transport,121.6
+Baguio City,2022-10,all_items,114.8
+Baguio City,2022-10,food,121.6
+Baguio City,2022-10,housing,111.2
+Baguio City,2022-10,transport,125.6
+Baguio City,2022-11,all_items,116.4
+Baguio City,2022-11,food,127.5
+Baguio City,2022-11,housing,111.4
+Baguio City,2022-11,transport,126.3
+Baguio City,2022-12,all_items,116.7
+Baguio City,2022-12,food,129.0
+Baguio City,2022-12,housing,111.6
+Baguio City,2022-12,transport,123.4
+Baguio City,2023-01,all_items,117.7
+Baguio City,2023-01,food,132.4
+Baguio City,2023-01,housing,111.6
+Baguio City,2023-01,transport,124.1
+Baguio City,2023-02,all_items,117.1
+Baguio City,2023-02,food,129.7
+Baguio City,2023-02,housing,112.2
+Baguio City,2023-02,transport,122.4
+Baguio City,2023-03,all_items,115.9
+Baguio City,2023-03,food,126.8
+Baguio City,2023-03,housing,110.9
+Baguio City,2023-03,transport,121.9
+Baguio City,2023-04,all_items,115.6
+Baguio City,2023-04,food,126.8
+Baguio City,2023-04,housing,109.7
+Baguio City,2023-04,transport,121.9
+Baguio City,2023-05,all_items,115.7
+Baguio City,2023-05,food,127.3
+Baguio City,2023-05,housing,110.1
+Baguio City,2023-05,transport,119.6
+Baguio City,2023-06,all_items,116.0
+Baguio City,2023-06,food,127.7
+Baguio City,2023-06,housing,110.3
+Baguio City,2023-06,transport,119.7
+Baguio City,2023-07,all_items,116.2
+Baguio City,2023-07,food,128.5
+Baguio City,2023-07,housing,110.1
+Baguio City,2023-07,transport,120.2
+Baguio City,2023-08,all_items,117.2
+Baguio City,2023-08,food,131.1
+Baguio City,2023-08,housing,110.2
+Baguio City,2023-08,transport,123.7
+Baguio City,2023-09,all_items,119.8
+Baguio City,2023-09,food,136.4
+Baguio City,2023-09,housing,111.0
+Baguio City,2023-09,transport,125.3
+Baguio City,2023-10,all_items,120.1
+Baguio City,2023-10,food,136.3
+Baguio City,2023-10,housing,111.6
+Baguio City,2023-10,transport,125.5
+Baguio City,2023-11,all_items,119.9
+Baguio City,2023-11,food,136.0
+Baguio City,2023-11,housing,110.7
+Baguio City,2023-11,transport,125.1
+Baguio City,2023-12,all_items,119.2
+Baguio City,2023-12,food,133.9
+Baguio City,2023-12,housing,110.7
+Baguio City,2023-12,transport,123.4
+Baguio City,2024-01,all_items,119.5
+Baguio City,2024-01,food,133.0
+Baguio City,2024-01,housing,111.9
+Baguio City,2024-01,transport,123.8
+Baguio City,2024-02,all_items,120.3
+Baguio City,2024-02,food,134.3
+Baguio City,2024-02,housing,112.6
+Baguio City,2024-02,transport,124.3
+Baguio City,2024-03,all_items,120.1
+Baguio City,2024-03,food,133.5
+Baguio City,2024-03,housing,112.6
+Baguio City,2024-03,transport,124.0
+Baguio City,2024-04,all_items,120.4
+Baguio City,2024-04,food,133.7
+Baguio City,2024-04,housing,112.9
+Baguio City,2024-04,transport,124.5
+Baguio City,2024-05,all_items,120.2
+Baguio City,2024-05,food,133.4
+Baguio City,2024-05,housing,112.8
+Baguio City,2024-05,transport,123.6
+Baguio City,2024-06,all_items,120.7
+Baguio City,2024-06,food,133.6
+Baguio City,2024-06,housing,113.9
+Baguio City,2024-06,transport,123.7
+Baguio City,2024-07,all_items,120.9
+Baguio City,2024-07,food,133.5
+Baguio City,2024-07,housing,114.2
+Baguio City,2024-07,transport,124.6
+Baguio City,2024-08,all_items,120.6
+Baguio City,2024-08,food,133.1
+Baguio City,2024-08,housing,114.1
+Baguio City,2024-08,transport,123.0
+Baguio City,2024-09,all_items,121.6
+Baguio City,2024-09,food,134.0
+Baguio City,2024-09,housing,115.7
+Baguio City,2024-09,transport,124.5
+Baguio City,2024-10,all_items,122.0
+Baguio City,2024-10,food,135.3
+Baguio City,2024-10,housing,115.7
+Baguio City,2024-10,transport,125.2
+Baguio City,2024-11,all_items,123.2
+Baguio City,2024-11,food,137.7
+Baguio City,2024-11,housing,117.1
+Baguio City,2024-11,transport,126.3
+Baguio City,2024-12,all_items,123.9
+Baguio City,2024-12,food,140.3
+Baguio City,2024-12,housing,117.1
+Baguio City,2024-12,transport,126.4
+Baguio City,2025-01,all_items,124.8
+Baguio City,2025-01,food,139.8
+Baguio City,2025-01,housing,118.6
+Baguio City,2025-01,transport,127.9
+Baguio City,2025-02,all_items,124.4
+Baguio City,2025-02,food,138.2
+Baguio City,2025-02,housing,118.2
+Baguio City,2025-02,transport,128.3
+Baguio City,2025-03,all_items,123.9
+Baguio City,2025-03,food,137.0
+Baguio City,2025-03,housing,117.8
+Baguio City,2025-03,transport,127.3
+Baguio City,2025-04,all_items,124.3
+Baguio City,2025-04,food,137.1
+Baguio City,2025-04,housing,118.8
+Baguio City,2025-04,transport,126.3
+Baguio City,2025-05,all_items,124.1
+Baguio City,2025-05,food,136.5
+Baguio City,2025-05,housing,118.9
+Baguio City,2025-05,transport,125.4
+Baguio City,2025-06,all_items,124.2
+Baguio City,2025-06,food,137.1
+Baguio City,2025-06,housing,118.3
+Baguio City,2025-06,transport,126.1
+Baguio City,2025-07,all_items,124.5
+Baguio City,2025-07,food,137.4
+Baguio City,2025-07,housing,118.6
+Baguio City,2025-07,transport,126.8
+Baguio City,2025-08,all_items,126.1
+Baguio City,2025-08,food,141.1
+Baguio City,2025-08,housing,119.8
+Baguio City,2025-08,transport,126.8
+Baguio City,2025-09,all_items,125.8
+Baguio City,2025-09,food,141.4
+Baguio City,2025-09,housing,118.4
+Baguio City,2025-09,transport,127.2
+Baguio City,2025-10,all_items,125.8
+Baguio City,2025-10,food,141.3
+Baguio City,2025-10,housing,118.5
+Baguio City,2025-10,transport,127.6
+Baguio City,2025-11,all_items,126.2
+Baguio City,2025-11,food,141.5
+Baguio City,2025-11,housing,118.8
+Baguio City,2025-11,transport,128.9
+Baguio City,2025-12,all_items,126.9
+Baguio City,2025-12,food,144.2
+Baguio City,2025-12,housing,119.3
+Baguio City,2025-12,transport,127.2
+Baguio City,2026-01,all_items,129.8
+Baguio City,2026-01,food,147.9
+Baguio City,2026-01,housing,124.5
+Baguio City,2026-01,transport,129.2
+Baguio City,2026-02,all_items,130.4
+Baguio City,2026-02,food,144.6
+Baguio City,2026-02,housing,127.2
+Baguio City,2026-02,transport,129.5
+Baguio City,2026-03,all_items,131.6
+Baguio City,2026-03,food,143.3
+Baguio City,2026-03,housing,126.3
+Baguio City,2026-03,transport,145.2
+Baguio City,2026-04,all_items,133.5
+Baguio City,2026-04,food,143.7
+Baguio City,2026-04,housing,130.1
+Baguio City,2026-04,transport,149.9
+Baguio City,2026-05,all_items,132.8
+Baguio City,2026-05,food,143.5
+Baguio City,2026-05,housing,130.6
+Baguio City,2026-05,transport,141.4
+Baguio City,2026-06,all_items,132.9
+Baguio City,2026-06,food,143.4
+Baguio City,2026-06,housing,130.5
+Baguio City,2026-06,transport,138.2
+Baguio City,2026-07,all_items,133.5
+Baguio City,2026-07,food,143.8
+Baguio City,2026-07,housing,131.0
+Baguio City,2026-07,transport,140.3
+Baguio City,2026-08,all_items,133.8
+Baguio City,2026-08,food,144.8
+Baguio City,2026-08,housing,130.6
+Baguio City,2026-08,transport,141.3
+Baguio City,2026-09,all_items,135.6
+Baguio City,2026-09,food,148.3
+Baguio City,2026-09,housing,132.0
+Baguio City,2026-09,transport,143.6
+Baguio City,2026-10,all_items,137.5
+Baguio City,2026-10,food,148.6
+Baguio City,2026-10,housing,134.0
+Baguio City,2026-10,transport,153.1
+Baguio City,2026-11,all_items,137.4
+Baguio City,2026-11,food,147.9
+Baguio City,2026-11,housing,134.9
+Baguio City,2026-11,transport,149.6
+Pangasinan,2018-01,all_items,96.7
+Pangasinan,2018-01,food,95.6
+Pangasinan,2018-01,housing,96.0
+Pangasinan,2018-01,transport,96.3
+Pangasinan,2018-02,all_items,97.4
+Pangasinan,2018-02,food,95.7
+Pangasinan,2018-02,housing,97.1
+Pangasinan,2018-02,transport,98.4
+Pangasinan,2018-03,all_items,98.0
+Pangasinan,2018-03,food,95.9
+Pangasinan,2018-03,housing,100.0
+Pangasinan,2018-03,transport,97.9
+Pangasinan,2018-04,all_items,98.4
+Pangasinan,2018-04,food,96.4
+Pangasinan,2018-04,housing,100.5
+Pangasinan,2018-04,transport,98.7
+Pangasinan,2018-05,all_items,98.7
+Pangasinan,2018-05,food,96.9
+Pangasinan,2018-05,housing,100.6
+Pangasinan,2018-05,transport,99.7
+Pangasinan,2018-06,all_items,99.6
+Pangasinan,2018-06,food,98.0
+Pangasinan,2018-06,housing,100.8
+Pangasinan,2018-06,transport,101.6
+Pangasinan,2018-07,all_items,100.0
+Pangasinan,2018-07,food,99.1
+Pangasinan,2018-07,housing,101.2
+Pangasinan,2018-07,transport,100.3
+Pangasinan,2018-08,all_items,101.2
+Pangasinan,2018-08,food,101.6
+Pangasinan,2018-08,housing,100.9
+Pangasinan,2018-08,transport,102.4
+Pangasinan,2018-09,all_items,103.2
+Pangasinan,2018-09,food,106.3
+Pangasinan,2018-09,housing,101.2
+Pangasinan,2018-09,transport,103.6
+Pangasinan,2018-10,all_items,103.0
+Pangasinan,2018-10,food,105.9
+Pangasinan,2018-10,housing,100.8
+Pangasinan,2018-10,transport,104.7
+Pangasinan,2018-11,all_items,102.1
+Pangasinan,2018-11,food,104.4
+Pangasinan,2018-11,housing,100.7
+Pangasinan,2018-11,transport,100.9
+Pangasinan,2018-12,all_items,101.5
+Pangasinan,2018-12,food,104.0
+Pangasinan,2018-12,housing,100.1
+Pangasinan,2018-12,transport,95.5
+Pangasinan,2019-01,all_items,101.8
+Pangasinan,2019-01,food,102.3
+Pangasinan,2019-01,housing,101.8
+Pangasinan,2019-01,transport,94.5
+Pangasinan,2019-02,all_items,102.0
+Pangasinan,2019-02,food,102.1
+Pangasinan,2019-02,housing,102.4
+Pangasinan,2019-02,transport,97.3
+Pangasinan,2019-03,all_items,102.0
+Pangasinan,2019-03,food,101.5
+Pangasinan,2019-03,housing,102.5
+Pangasinan,2019-03,transport,98.9
+Pangasinan,2019-04,all_items,102.0
+Pangasinan,2019-04,food,101.2
+Pangasinan,2019-04,housing,102.6
+Pangasinan,2019-04,transport,100.3
+Pangasinan,2019-05,all_items,102.4
+Pangasinan,2019-05,food,101.7
+Pangasinan,2019-05,housing,103.4
+Pangasinan,2019-05,transport,101.0
+Pangasinan,2019-06,all_items,102.4
+Pangasinan,2019-06,food,101.7
+Pangasinan,2019-06,housing,103.8
+Pangasinan,2019-06,transport,98.9
+Pangasinan,2019-07,all_items,102.4
+Pangasinan,2019-07,food,101.7
+Pangasinan,2019-07,housing,103.2
+Pangasinan,2019-07,transport,99.4
+Pangasinan,2019-08,all_items,102.5
+Pangasinan,2019-08,food,102.5
+Pangasinan,2019-08,housing,102.1
+Pangasinan,2019-08,transport,99.1
+Pangasinan,2019-09,all_items,102.8
+Pangasinan,2019-09,food,102.2
+Pangasinan,2019-09,housing,103.5
+Pangasinan,2019-09,transport,100.4
+Pangasinan,2019-10,all_items,102.6
+Pangasinan,2019-10,food,102.1
+Pangasinan,2019-10,housing,102.6
+Pangasinan,2019-10,transport,100.9
+Pangasinan,2019-11,all_items,102.8
+Pangasinan,2019-11,food,103.4
+Pangasinan,2019-11,housing,101.3
+Pangasinan,2019-11,transport,99.9
+Pangasinan,2019-12,all_items,104.0
+Pangasinan,2019-12,food,106.2
+Pangasinan,2019-12,housing,101.6
+Pangasinan,2019-12,transport,99.0
+Pangasinan,2020-01,all_items,104.6
+Pangasinan,2020-01,food,106.9
+Pangasinan,2020-01,housing,102.4
+Pangasinan,2020-01,transport,99.4
+Pangasinan,2020-02,all_items,104.6
+Pangasinan,2020-02,food,104.9
+Pangasinan,2020-02,housing,106.3
+Pangasinan,2020-02,transport,98.1
+Pangasinan,2020-03,all_items,104.2
+Pangasinan,2020-03,food,104.6
+Pangasinan,2020-03,housing,104.8
+Pangasinan,2020-03,transport,97.3
+Pangasinan,2020-04,all_items,103.5
+Pangasinan,2020-04,food,104.3
+Pangasinan,2020-04,housing,103.8
+Pangasinan,2020-04,transport,91.3
+Pangasinan,2020-05,all_items,103.7
+Pangasinan,2020-05,food,104.8
+Pangasinan,2020-05,housing,103.8
+Pangasinan,2020-05,transport,92.0
+Pangasinan,2020-06,all_items,104.0
+Pangasinan,2020-06,food,105.1
+Pangasinan,2020-06,housing,103.2
+Pangasinan,2020-06,transport,94.7
+Pangasinan,2020-07,all_items,104.8
+Pangasinan,2020-07,food,105.3
+Pangasinan,2020-07,housing,103.0
+Pangasinan,2020-07,transport,103.9
+Pangasinan,2020-08,all_items,105.1
+Pangasinan,2020-08,food,105.5
+Pangasinan,2020-08,housing,102.7
+Pangasinan,2020-08,transport,104.8
+Pangasinan,2020-09,all_items,105.2
+Pangasinan,2020-09,food,105.3
+Pangasinan,2020-09,housing,103.5
+Pangasinan,2020-09,transport,104.6
+Pangasinan,2020-10,all_items,105.5
+Pangasinan,2020-10,food,107.0
+Pangasinan,2020-10,housing,101.6
+Pangasinan,2020-10,transport,104.2
+Pangasinan,2020-11,all_items,106.8
+Pangasinan,2020-11,food,109.5
+Pangasinan,2020-11,housing,102.0
+Pangasinan,2020-11,transport,103.8
+Pangasinan,2020-12,all_items,107.4
+Pangasinan,2020-12,food,111.2
+Pangasinan,2020-12,housing,101.3
+Pangasinan,2020-12,transport,105.1
+Pangasinan,2021-01,all_items,107.5
+Pangasinan,2021-01,food,110.3
+Pangasinan,2021-01,housing,102.5
+Pangasinan,2021-01,transport,105.8
+Pangasinan,2021-02,all_items,109.1
+Pangasinan,2021-02,food,113.8
+Pangasinan,2021-02,housing,102.6
+Pangasinan,2021-02,transport,105.8
+Pangasinan,2021-03,all_items,108.7
+Pangasinan,2021-03,food,111.7
+Pangasinan,2021-03,housing,103.5
+Pangasinan,2021-03,transport,107.7
+Pangasinan,2021-04,all_items,109.1
+Pangasinan,2021-04,food,112.1
+Pangasinan,2021-04,housing,104.4
+Pangasinan,2021-04,transport,107.6
+Pangasinan,2021-05,all_items,108.7
+Pangasinan,2021-05,food,110.5
+Pangasinan,2021-05,housing,105.5
+Pangasinan,2021-05,transport,108.3
+Pangasinan,2021-06,all_items,108.2
+Pangasinan,2021-06,food,109.1
+Pangasinan,2021-06,housing,105.2
+Pangasinan,2021-06,transport,109.4
+Pangasinan,2021-07,all_items,109.2
+Pangasinan,2021-07,food,110.2
+Pangasinan,2021-07,housing,106.5
+Pangasinan,2021-07,transport,111.2
+Pangasinan,2021-08,all_items,109.9
+Pangasinan,2021-08,food,111.9
+Pangasinan,2021-08,housing,106.6
+Pangasinan,2021-08,transport,111.4
+Pangasinan,2021-09,all_items,110.2
+Pangasinan,2021-09,food,112.7
+Pangasinan,2021-09,housing,105.8
+Pangasinan,2021-09,transport,111.5
+Pangasinan,2021-10,all_items,110.3
+Pangasinan,2021-10,food,112.6
+Pangasinan,2021-10,housing,105.6
+Pangasinan,2021-10,transport,114.4
+Pangasinan,2021-11,all_items,110.7
+Pangasinan,2021-11,food,112.8
+Pangasinan,2021-11,housing,106.1
+Pangasinan,2021-11,transport,116.5
+Pangasinan,2021-12,all_items,110.8
+Pangasinan,2021-12,food,112.6
+Pangasinan,2021-12,housing,107.1
+Pangasinan,2021-12,transport,114.4
+Pangasinan,2022-01,all_items,111.0
+Pangasinan,2022-01,food,112.8
+Pangasinan,2022-01,housing,106.7
+Pangasinan,2022-01,transport,116.2
+Pangasinan,2022-02,all_items,111.7
+Pangasinan,2022-02,food,112.2
+Pangasinan,2022-02,housing,110.5
+Pangasinan,2022-02,transport,118.1
+Pangasinan,2022-03,all_items,113.1
+Pangasinan,2022-03,food,113.0
+Pangasinan,2022-03,housing,113.9
+Pangasinan,2022-03,transport,122.5
+Pangasinan,2022-04,all_items,113.8
+Pangasinan,2022-04,food,114.0
+Pangasinan,2022-04,housing,113.5
+Pangasinan,2022-04,transport,126.5
+Pangasinan,2022-05,all_items,114.4
+Pangasinan,2022-05,food,114.6
+Pangasinan,2022-05,housing,114.1
+Pangasinan,2022-05,transport,128.3
+Pangasinan,2022-06,all_items,115.2
+Pangasinan,2022-06,food,115.8
+Pangasinan,2022-06,housing,113.7
+Pangasinan,2022-06,transport,131.7
+Pangasinan,2022-07,all_items,115.8
+Pangasinan,2022-07,food,116.9
+Pangasinan,2022-07,housing,114.3
+Pangasinan,2022-07,transport,132.0
+Pangasinan,2022-08,all_items,117.0
+Pangasinan,2022-08,food,117.8
+Pangasinan,2022-08,housing,118.7
+Pangasinan,2022-08,transport,126.5
+Pangasinan,2022-09,all_items,117.3
+Pangasinan,2022-09,food,117.9
+Pangasinan,2022-09,housing,118.5
+Pangasinan,2022-09,transport,126.6
+Pangasinan,2022-10,all_items,118.6
+Pangasinan,2022-10,food,120.7
+Pangasinan,2022-10,housing,120.0
+Pangasinan,2022-10,transport,124.4
+Pangasinan,2022-11,all_items,119.4
+Pangasinan,2022-11,food,121.3
+Pangasinan,2022-11,housing,120.7
+Pangasinan,2022-11,transport,125.9
+Pangasinan,2022-12,all_items,120.2
+Pangasinan,2022-12,food,123.2
+Pangasinan,2022-12,housing,120.9
+Pangasinan,2022-12,transport,124.7
+Pangasinan,2023-01,all_items,122.3
+Pangasinan,2023-01,food,125.9
+Pangasinan,2023-01,housing,122.3
+Pangasinan,2023-01,transport,124.7
+Pangasinan,2023-02,all_items,122.1
+Pangasinan,2023-02,food,124.7
+Pangasinan,2023-02,housing,122.1
+Pangasinan,2023-02,transport,124.6
+Pangasinan,2023-03,all_items,121.8
+Pangasinan,2023-03,food,124.5
+Pangasinan,2023-03,housing,119.9
+Pangasinan,2023-03,transport,125.0
+Pangasinan,2023-04,all_items,121.7
+Pangasinan,2023-04,food,123.4
+Pangasinan,2023-04,housing,121.1
+Pangasinan,2023-04,transport,125.1
+Pangasinan,2023-05,all_items,121.4
+Pangasinan,2023-05,food,123.9
+Pangasinan,2023-05,housing,119.3
+Pangasinan,2023-05,transport,123.0
+Pangasinan,2023-06,all_items,121.1
+Pangasinan,2023-06,food,124.3
+Pangasinan,2023-06,housing,116.5
+Pangasinan,2023-06,transport,122.2
+Pangasinan,2023-07,all_items,121.1
+Pangasinan,2023-07,food,124.8
+Pangasinan,2023-07,housing,114.9
+Pangasinan,2023-07,transport,122.3
+Pangasinan,2023-08,all_items,122.7
+Pangasinan,2023-08,food,130.1
+Pangasinan,2023-08,housing,111.2
+Pangasinan,2023-08,transport,125.5
+Pangasinan,2023-09,all_items,124.3
+Pangasinan,2023-09,food,134.1
+Pangasinan,2023-09,housing,110.3
+Pangasinan,2023-09,transport,127.8
+Pangasinan,2023-10,all_items,124.5
+Pangasinan,2023-10,food,132.9
+Pangasinan,2023-10,housing,113.9
+Pangasinan,2023-10,transport,127.1
+Pangasinan,2023-11,all_items,124.0
+Pangasinan,2023-11,food,131.1
+Pangasinan,2023-11,housing,115.8
+Pangasinan,2023-11,transport,125.4
+Pangasinan,2023-12,all_items,123.5
+Pangasinan,2023-12,food,130.2
+Pangasinan,2023-12,housing,114.5
+Pangasinan,2023-12,transport,124.1
+Pangasinan,2024-01,all_items,124.9
+Pangasinan,2024-01,food,132.3
+Pangasinan,2024-01,housing,116.3
+Pangasinan,2024-01,transport,123.7
+Pangasinan,2024-02,all_items,125.0
+Pangasinan,2024-02,food,133.5
+Pangasinan,2024-02,housing,112.8
+Pangasinan,2024-02,transport,125.0
+Pangasinan,2024-03,all_items,124.8
+Pangasinan,2024-03,food,132.5
+Pangasinan,2024-03,housing,113.1
+Pangasinan,2024-03,transport,125.0
+Pangasinan,2024-04,all_items,124.8
+Pangasinan,2024-04,food,131.8
+Pangasinan,2024-04,housing,114.0
+Pangasinan,2024-04,transport,126.4
+Pangasinan,2024-05,all_items,124.5
+Pangasinan,2024-05,food,131.8
+Pangasinan,2024-05,housing,112.4
+Pangasinan,2024-05,transport,125.4
+Pangasinan,2024-06,all_items,124.4
+Pangasinan,2024-06,food,131.4
+Pangasinan,2024-06,housing,112.7
+Pangasinan,2024-06,transport,124.9
+Pangasinan,2024-07,all_items,124.8
+Pangasinan,2024-07,food,132.9
+Pangasinan,2024-07,housing,111.4
+Pangasinan,2024-07,transport,125.4
+Pangasinan,2024-08,all_items,125.0
+Pangasinan,2024-08,food,133.5
+Pangasinan,2024-08,housing,111.5
+Pangasinan,2024-08,transport,123.5
+Pangasinan,2024-09,all_items,125.3
+Pangasinan,2024-09,food,133.1
+Pangasinan,2024-09,housing,114.4
+Pangasinan,2024-09,transport,121.1
+Pangasinan,2024-10,all_items,126.4
+Pangasinan,2024-10,food,136.0
+Pangasinan,2024-10,housing,114.2
+Pangasinan,2024-10,transport,120.8
+Pangasinan,2024-11,all_items,125.8
+Pangasinan,2024-11,food,135.0
+Pangasinan,2024-11,housing,112.9
+Pangasinan,2024-11,transport,121.0
+Pangasinan,2024-12,all_items,126.9
+Pangasinan,2024-12,food,136.6
+Pangasinan,2024-12,housing,114.8
+Pangasinan,2024-12,transport,122.6
+Pangasinan,2025-01,all_items,128.1
+Pangasinan,2025-01,food,139.1
+Pangasinan,2025-01,housing,113.8
+Pangasinan,2025-01,transport,123.5
+Pangasinan,2025-02,all_items,127.9
+Pangasinan,2025-02,food,137.9
+Pangasinan,2025-02,housing,113.7
+Pangasinan,2025-02,transport,124.2
+Pangasinan,2025-03,all_items,127.7
+Pangasinan,2025-03,food,137.4
+Pangasinan,2025-03,housing,114.4
+Pangasinan,2025-03,transport,123.1
+Pangasinan,2025-04,all_items,127.1
+Pangasinan,2025-04,food,135.7
+Pangasinan,2025-04,housing,114.2
+Pangasinan,2025-04,transport,122.3
+Pangasinan,2025-05,all_items,127.7
+Pangasinan,2025-05,food,134.8
+Pangasinan,2025-05,housing,118.0
+Pangasinan,2025-05,transport,120.9
+Pangasinan,2025-06,all_items,128.2
+Pangasinan,2025-06,food,135.2
+Pangasinan,2025-06,housing,118.8
+Pangasinan,2025-06,transport,121.3
+Pangasinan,2025-07,all_items,128.9
+Pangasinan,2025-07,food,135.7
+Pangasinan,2025-07,housing,117.4
+Pangasinan,2025-07,transport,124.8
+Pangasinan,2025-08,all_items,130.1
+Pangasinan,2025-08,food,138.2
+Pangasinan,2025-08,housing,118.8
+Pangasinan,2025-08,transport,124.2
+Pangasinan,2025-09,all_items,130.0
+Pangasinan,2025-09,food,138.0
+Pangasinan,2025-09,housing,118.6
+Pangasinan,2025-09,transport,124.2
+Pangasinan,2025-10,all_items,129.5
+Pangasinan,2025-10,food,137.4
+Pangasinan,2025-10,housing,117.3
+Pangasinan,2025-10,transport,123.5
+Pangasinan,2025-11,all_items,129.5
+Pangasinan,2025-11,food,136.7
+Pangasinan,2025-11,housing,117.6
+Pangasinan,2025-11,transport,124.5
+Pangasinan,2025-12,all_items,130.8
+Pangasinan,2025-12,food,140.4
+Pangasinan,2025-12,housing,117.4
+Pangasinan,2025-12,transport,123.6
+Pangasinan,2026-01,all_items,131.2
+Pangasinan,2026-01,food,141.1
+Pangasinan,2026-01,housing,118.0
+Pangasinan,2026-01,transport,124.1
+Pangasinan,2026-02,all_items,130.0
+Pangasinan,2026-02,food,137.2
+Pangasinan,2026-02,housing,117.1
+Pangasinan,2026-02,transport,124.8
+Pangasinan,2026-03,all_items,132.4
+Pangasinan,2026-03,food,138.8
+Pangasinan,2026-03,housing,119.7
+Pangasinan,2026-03,transport,139.2
+Pangasinan,2026-04,all_items,136.5
+Pangasinan,2026-04,food,141.5
+Pangasinan,2026-04,housing,125.9
+Pangasinan,2026-04,transport,158.6
+Pangasinan,2026-05,all_items,134.8
+Pangasinan,2026-05,food,140.4
+Pangasinan,2026-05,housing,124.5
+Pangasinan,2026-05,transport,145.9
+Pangasinan,2026-06,all_items,134.2
+Pangasinan,2026-06,food,140.4
+Pangasinan,2026-06,housing,123.5
+Pangasinan,2026-06,transport,141.0
+Pangasinan,2026-07,all_items,134.8
+Pangasinan,2026-07,food,141.2
+Pangasinan,2026-07,housing,123.7
+Pangasinan,2026-07,transport,140.5
+Pangasinan,2026-08,all_items,134.4
+Pangasinan,2026-08,food,139.8
+Pangasinan,2026-08,housing,122.2
+Pangasinan,2026-08,transport,145.2
+Pangasinan,2026-09,all_items,136.9
+Pangasinan,2026-09,food,145.2
+Pangasinan,2026-09,housing,121.1
+Pangasinan,2026-09,transport,148.9
+Pangasinan,2026-10,all_items,138.6
+Pangasinan,2026-10,food,144.9
+Pangasinan,2026-10,housing,124.3
+Pangasinan,2026-10,transport,159.9
+Pangasinan,2026-11,all_items,137.7
+Pangasinan,2026-11,food,143.0
+Pangasinan,2026-11,housing,125.0
+Pangasinan,2026-11,transport,155.1
