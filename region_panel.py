@@ -110,6 +110,8 @@ def main():
     valid=[x for x in rows if all(v is not None for v in x[1:])]
     reverse=sum((a-c)*(b-d)<0 for m,a,b,c,d in valid)
     m,a,b,c,d=next(x for x in rows if x[0]=="2026-04")
-    print(f"April 2026, regional rates: CAR {a:.1f}%; Ilocos {c:.1f}%.")
+    def show_rate(value):
+        return "unavailable" if value is None else f"{value:.1f}%"
+    print(f"April 2026, regional rates: CAR {show_rate(a)}; Ilocos {show_rate(c)}.")
     print(f"Opposite regional and local rankings: {reverse} / {len(valid)} comparable months; ties excluded from numerator.")
 if __name__=="__main__": main()
