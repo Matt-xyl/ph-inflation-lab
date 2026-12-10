@@ -2,6 +2,13 @@
 
 **Did prices rise faster in Baguio City or Pangasinan, and would the answer change for a budget that puts more weight on food?** This portfolio project compares monthly all-items consumer price indexes (CPI) and runs a sensitivity check with two hypothetical baskets.
 
+## Branches & Major Variants
+
+| Branch | Finding |
+|---|---|
+| [Basket-weight flip atlas](https://github.com/Matt-xyl/ph-inflation-lab/tree/variant/simplex-flip-atlas) | With transport fixed at 25%, the November 2026 ranking changes near 42.97685% food. |
+| [Regional comparison](https://github.com/Matt-xyl/ph-inflation-lab/tree/variant/regional-panel) | CAR versus Ilocos gave the opposite inflation ranking to Baguio versus Pangasinan in 17 of 95 paired months. |
+
 ## One month, a different answer
 
 In November 2026, keep transport at 25% and shift weight from housing to food. At 40% food, Baguio City's hypothetical basket grew **0.20266 percentage points faster** than Pangasinan's. At 50% food it grew **0.46957 points slower**. A tie occurs between **42.9768% and 42.9769% food**: the sign changes there using the published one-decimal indexes. That precision locates the crossover in this calculation; it doesn't estimate a real household's budget. Run `python basket_case.py` to see both sides of it.
