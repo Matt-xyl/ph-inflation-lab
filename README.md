@@ -1,4 +1,8 @@
-# Philippine Inflation Lab
+# Regional inflation versus local inflation
+
+**17 of 95 paired months gave opposite rankings** for the regional pair and the city/province pair. [Read the regional analysis, data limits, and reproduction instructions.](REGIONAL-PANEL.md)
+
+## Original two-locality analysis
 
 **Did prices rise faster in Baguio City or Pangasinan, and would the answer change for a budget that puts more weight on food?** This portfolio project compares monthly all-items consumer price indexes (CPI) and runs a sensitivity check with two hypothetical baskets.
 

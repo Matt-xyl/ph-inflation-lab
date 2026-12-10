@@ -1,0 +1,75 @@
+{
+  "geography": "Published CAR and Region I aggregates; no reconstructed boundaries.",
+  "selected_source_codes": {
+    "Commodity Description": {
+      "0": "headline"
+    },
+    "Geolocation": {
+      "11": "Ilocos",
+      "3": "CAR"
+    },
+    "Period": {
+      "0": 1,
+      "1": 2,
+      "10": 11,
+      "11": 12,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 8,
+      "8": 9,
+      "9": 10
+    },
+    "Year": {
+      "0": 2018,
+      "1": 2019,
+      "2": 2020,
+      "3": 2021,
+      "4": 2022,
+      "5": 2023,
+      "6": 2024,
+      "7": 2025,
+      "8": 2026
+    }
+  },
+  "selection_by_label": {
+    "Commodity Description": {
+      "0 - ALL ITEMS": "headline"
+    },
+    "Geolocation": {
+      "..Cordillera Administrative Region (CAR)": "CAR",
+      "..Region I (Ilocos Region)": "Ilocos"
+    },
+    "Period": {
+      "Apr": 4,
+      "Aug": 8,
+      "Dec": 12,
+      "Feb": 2,
+      "Jan": 1,
+      "Jul": 7,
+      "Jun": 6,
+      "Mar": 3,
+      "May": 5,
+      "Nov": 11,
+      "Oct": 10,
+      "Sep": 9
+    },
+    "Year": {
+      "2018": 2018,
+      "2019": 2019,
+      "2020": 2020,
+      "2021": 2021,
+      "2022": 2022,
+      "2023": 2023,
+      "2024": 2024,
+      "2025": 2025,
+      "2026": 2026
+    }
+  },
+  "sha256": "7eba5ced30b100bd66580c8cbb3ef5bc7891a01498a50e661b1110dbe3ed10cf",
+  "source": "https://openstat.psa.gov.ph/PXWeb/api/v1/en/DB/2M/PI/CPI/2018NEW/0012M4ACP22.px",
+  "table": "0012M4ACP22",
+  "title": "Consumer Price Index for All Income Households by Commodity Group (2018=100): January 2018 - November 2026"
+}
