@@ -1,4 +1,8 @@
-# Philippine Inflation Lab
+# The basket-weight flip atlas
+
+**November 2026: the ranking flips near 42.97685% food at 25% transport.** [See the sampled map, exact slice bounds, math, and tests.](SIMPLEX.md)
+
+## Original two-locality analysis
 
 **Did prices rise faster in Baguio City or Pangasinan, and would the answer change for a budget that puts more weight on food?** This portfolio project compares monthly all-items consumer price indexes (CPI) and runs a sensitivity check with two hypothetical baskets.
 
