@@ -2,8 +2,7 @@
 <title id="title">All-items inflation in Baguio and Pangasinan</title><desc id="desc">Percent change from the same month one year earlier, using each place’s official all-items CPI. Nov 2026: Baguio City 8.87%, Pangasinan 6.33%. A higher line means faster price growth, not a higher cost of living. Source: Philippine Statistics Authority, OpenSTAT. Lines break where observations are missing.</desc>
 <rect width="1000" height="543" rx="10" fill="#FAF9F4"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="41" y="33" font-size="13" fill="#48605F" font-weight="bold" letter-spacing="1.4">PHILIPPINE INFLATION LAB   /   01   PRICE CHANGE</text>
-<text x="40" y="74" font-size="34" fill="#172E34" font-weight="bold">All-items inflation in Baguio and Pangasinan</text>
+<text x="40" y="65" font-size="34" fill="#172E34" font-weight="bold">All-items inflation in Baguio and Pangasinan</text>
 <text x="42" y="103" font-size="17" fill="#263841" >Percent change from the same month one year earlier, using each place’s official all-items CPI.</text>
 <path d="M43 131h31" stroke="#116365" stroke-width="3.5" />
 <text x="84" y="136" font-size="16" fill="#23363D" >Baguio City</text>

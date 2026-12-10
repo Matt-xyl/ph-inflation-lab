@@ -12,11 +12,11 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parent
 PLACES = ("Baguio City", "Pangasinan")
-BENCHMARK = Decimal("7.4")  # PSA CAR, revised April 2026 release, p. 6.
+BENCHMARK = Decimal("7.4")  # PSA CAR, revised April 2026 release, p. 1.
 CPI_URL = ("https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2M__PI__CPI__2018NEW/"
            "0012M4ACP22.px/")
 BULLETIN_URL = ("https://rssocar.psa.gov.ph/system/files/"
-                "CAR-SSR-2026-026_April-2026_Inflation-Report-Revised.pdf#page=6")
+                "CAR-SSR-2026-026_April-2026_Inflation-Report-Revised.pdf#page=1")
 COLORS = ("#116365", "#A54A25")
 MAIN = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 OFFICE_REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
@@ -89,9 +89,9 @@ def render_chart(path, months, values, *, section, title, subtitle, names, unit,
            f'<title id="title">{escape(title)}</title><desc id="desc">{escape(desc)}</desc>',
            '<rect width="1000" height="543" rx="10" fill="#FAF9F4"/>',
            '<g font-family="Arial, Helvetica, sans-serif">',
-           svg_text(41, 33, "PHILIPPINE INFLATION LAB   /   "+section, 13, "#48605F",
-                    'font-weight="bold" letter-spacing="1.4"'),
-           svg_text(40, 74, title, 34, "#172E34", 'font-weight="bold"'),
+           
+
+           svg_text(40, 65, title, 34, "#172E34", 'font-weight="bold"'),
            svg_text(42, 103, subtitle, 17)]
     for i, (name, color) in enumerate(zip(names, COLORS)):
         x = 43 + i*244
