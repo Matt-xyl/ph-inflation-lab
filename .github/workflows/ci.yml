@@ -26,3 +26,5 @@ jobs:
           python report_assets.py
       - name: Independently reconcile results
         run: python verify_build.py
+      - name: Check exact input-precision report
+        run: python precision_envelope.py --verify-release

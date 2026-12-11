@@ -1,0 +1,191 @@
+month,basket,food_weight,transport_weight,housing_weight,half_width_index_points,published_gap_pp,lower_gap_pp,upper_gap_pp,ranking,rule,source,source_retrieval_date
+2019-01,baseline,2/5,1/4,7/20,1/20,-432290000/187168531,-78603500/31194471,-49119875/23396267,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-01,food_heavy,1/2,1/4,1/4,1/20,-931160/299897,-6212750/1874337,-10853500/3748749,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-02,baseline,2/5,1/4,7/20,1/20,-1086314800/381086283,-1165510800/381083203,-1007118800/381089163,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-02,food_heavy,1/2,1/4,1/4,1/20,-11865400/3052641,-20830200/5087683,-56163400/15263353,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-03,baseline,2/5,1/4,7/20,1/20,-252806850/97111021,-60605800/21580063,-155258400/64741139,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-03,food_heavy,1/2,1/4,1/4,1/20,-1815400/515703,-960670/257849,-6410475/1933904,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-04,baseline,2/5,1/4,7/20,1/20,-5860125/3759262,-86182875/48870166,-2451125/1810023,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-04,food_heavy,1/2,1/4,1/4,1/20,-69835/27804,-10574500/3892533,-1795860/778517,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-05,baseline,2/5,1/4,7/20,1/20,-231113500/131523757,-773741500/394569471,-612939500/394572871,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-05,food_heavy,1/2,1/4,1/4,1/20,-42853700/15728531,-15353300/5242809,-39647500/15728627,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-06,baseline,2/5,1/4,7/20,1/20,-4631125/3031358,-345879750/200069303,-88476250/66689951,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-06,food_heavy,1/2,1/4,1/4,1/20,-8510275/3990972,-18625650/7981919,-3083090/1596393,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-07,baseline,2/5,1/4,7/20,1/20,-241966000/399518623,-322402000/399519303,-161530000/399517743,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-07,food_heavy,1/2,1/4,1/4,1/20,-2735400/2278861,-406520/290037,-15937000/15952011,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-08,baseline,2/5,1/4,7/20,1/20,900/20311,-1306775/8506119,24727200/102072383,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-08,food_heavy,1/2,1/4,1/4,1/20,-17660/54471,-4264100/8170693,-21100/166747,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-09,baseline,2/5,1/4,7/20,1/20,7100575/17699528,2766775/13274741,31536350/53098179,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-09,food_heavy,1/2,1/4,1/4,1/20,2844150/4272089,253125/534016,305275/356004,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-10,baseline,2/5,1/4,7/20,1/20,96197000/84733803,26609800/28244833,112564600/84733067,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-10,food_heavy,1/2,1/4,1/4,1/20,8886200/5676671,23382200/17030193,1197400/681193,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-11,baseline,2/5,1/4,7/20,1/20,158796800/207434893,19678300/34572603,49880950/51858517,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-11,food_heavy,1/2,1/4,1/4,1/20,610100/692379,5691800/8308601,8950600/8308491,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-12,baseline,2/5,1/4,7/20,1/20,5512000/10536093,32101500/100093321,18156625/25023099,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2019-12,food_heavy,1/2,1/4,1/4,1/20,2377250/4004721,3132500/8009507,2125500/2669791,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-01,baseline,2/5,1/4,7/20,1/20,-503570/7985951,-23645/88733,560455/3992964,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-01,food_heavy,1/2,1/4,1/4,1/20,-1097350/2649949,-2457325/3974944,-834725/3974901,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-02,baseline,2/5,1/4,7/20,1/20,78068200/403030151,-3341800/403032551,17719800/44780839,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-02,food_heavy,1/2,1/4,1/4,1/20,1768040/3202927,5593400/16014779,1343000/1779387,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-03,baseline,2/5,1/4,7/20,1/20,7671395/10129108,5638345/10129161,646963/675270,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-03,food_heavy,1/2,1/4,1/4,1/20,59130/67063,248800/365801,256400/236691,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-04,baseline,2/5,1/4,7/20,1/20,1043649900/409330103,106938100/45481247,1124856900/409328783,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-04,food_heavy,1/2,1/4,1/4,1/20,49778300/16240371,46536100/16240459,706940/216537,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-05,baseline,2/5,1/4,7/20,1/20,23701125/17231899,243774500/206783613,325052500/206781863,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-05,food_heavy,1/2,1/4,1/4,1/20,12573400/8198819,5476100/4099437,354865/204969,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-06,baseline,2/5,1/4,7/20,1/20,531556700/408913659,450367700/408916059,30100/20087,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-06,food_heavy,1/2,1/4,1/4,1/20,6100/5633,4781900/5413353,20826900/16239811,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-07,baseline,2/5,1/4,7/20,1/20,-1424950/4092429,-560845/1023112,-75815/511551,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-07,food_heavy,1/2,1/4,1/4,1/20,-217925/406609,-749050/1016529,-227050/677677,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-08,baseline,2/5,1/4,7/20,1/20,-71774850/102027701,-1921325/2125587,-12831525/25506794,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-08,food_heavy,1/2,1/4,1/4,1/20,-528800/677677,-399005/406609,-1177775/2033016,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-09,baseline,2/5,1/4,7/20,1/20,-261556750/206597187,-151269625/103299136,-36762375/34432667,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-09,food_heavy,1/2,1/4,1/4,1/20,-329075/195984,-15458050/8231377,-37490/25327,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-10,baseline,2/5,1/4,7/20,1/20,-6332804/3308069,-11646980/5513463,-4055300/2362899,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-10,food_heavy,1/2,1/4,1/4,1/20,-44124700/16515927,-1896100/660639,-40846900/16515871,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-11,baseline,2/5,1/4,7/20,1/20,-175769600/69078087,-284249400/103617103,-355350/151487,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-11,food_heavy,1/2,1/4,1/4,1/20,-202670/69037,-25970200/8284457,-22670600/8284419,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-12,baseline,2/5,1/4,7/20,1/20,-12452300/11075893,-12645100/9565561,-16249600/17536791,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2020-12,food_heavy,1/2,1/4,1/4,1/20,-440080/337421,-1055925/702964,-4666450/4217739,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-01,baseline,2/5,1/4,7/20,1/20,-10447810/42557261,-9407005/21278686,-23129/472857,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-01,food_heavy,1/2,1/4,1/4,1/20,123685/850941,-440350/8509469,971350/2836449,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-02,baseline,2/5,1/4,7/20,1/20,-10275205/10638594,-6187415/5319323,-1167940/1519791,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-02,food_heavy,1/2,1/4,1/4,1/20,-31425/19418,-51280/28221,-166925/117586,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-03,baseline,2/5,1/4,7/20,1/20,-158962640/84312331,-58569680/28104153,-142216240/84312163,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-03,food_heavy,1/2,1/4,1/4,1/20,-12928600/5597793,-443560/176773,-7086680/3358663,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-04,baseline,2/5,1/4,7/20,1/20,-1156531/230533,-216520080/41495537,-199831080/41496323,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-04,food_heavy,1/2,1/4,1/4,1/20,-4389300/754919,-1665140/276801,-5826300/1038023,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-05,baseline,2/5,1/4,7/20,1/20,-421852/109917,-8325805/2060938,-14987290/4121897,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-05,food_heavy,1/2,1/4,1/4,1/20,-3791900/914177,-17895850/4113793,-8115625/2056899,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-06,baseline,2/5,1/4,7/20,1/20,-542419450/207519363,-292046725/103759629,-250372725/103759684,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-06,food_heavy,1/2,1/4,1/4,1/20,-22210850/8288511,-11938925/4144264,-684795/276283,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-07,baseline,2/5,1/4,7/20,1/20,-88096550/71353211,-153270575/107030479,-111019075/107029104,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-07,food_heavy,1/2,1/4,1/4,1/20,-377426/342183,-74177/57031,-3872375/4277248,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-08,baseline,2/5,1/4,7/20,1/20,-71434900/214136809,-18982900/35689749,-1810775/13383439,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-08,food_heavy,1/2,1/4,1/4,1/20,-332020/1713339,-210075/535424,20500/4283301,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-09,baseline,2/5,1/4,7/20,1/20,732799900/426569489,71962100/47397141,116848700/60937787,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-09,food_heavy,1/2,1/4,1/4,1/20,33445100/17028529,6006580/3405753,124940/57723,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-10,baseline,2/5,1/4,7/20,1/20,451359100/212693611,102166775/53174029,82341850/35448501,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-10,food_heavy,1/2,1/4,1/4,1/20,23124300/8528237,2141110/852837,248375/85281,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-11,baseline,2/5,1/4,7/20,1/20,82899220/43388457,2063695/1205249,9150542/4338793,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-11,food_heavy,1/2,1/4,1/4,1/20,635175/242431,21138100/8727653,196756/69819,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-12,baseline,2/5,1/4,7/20,1/20,32318600/55558451,21517975/55558836,14373075/18519347,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2021-12,food_heavy,1/2,1/4,1/4,1/20,528625/374128,1095050/897917,15850/9867,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-01,baseline,2/5,1/4,7/20,1/20,8279750/74915991,-9292625/112374399,34131875/112373524,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-01,food_heavy,1/2,1/4,1/4,1/20,2531025/4537762,3316550/9075579,1361510/1815093,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-02,baseline,2/5,1/4,7/20,1/20,35461700/57044247,98024300/228179063,185669300/228174813,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-02,food_heavy,1/2,1/4,1/4,1/20,46925/24307,595200/342103,3918520/1847307,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-03,baseline,2/5,1/4,7/20,1/20,-14409300/37923811,-8164925/14221571,-2642050/14221281,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-03,food_heavy,1/2,1/4,1/4,1/20,456980/458503,306975/382091,2727950/2292483,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-04,baseline,2/5,1/4,7/20,1/20,5528075/28485761,-25925/28486136,7388050/18990249,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-04,food_heavy,1/2,1/4,1/4,1/20,2230900/1528881,36260/28667,1895950/1146641,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-05,baseline,2/5,1/4,7/20,1/20,7231325/11345311,6669900/15127301,7568180/9076113,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-05,food_heavy,1/2,1/4,1/4,1/20,62640/33697,285400/171667,747976/363921,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-06,baseline,2/5,1/4,7/20,1/20,-78410400/226843021,-10266325/18903798,-16812450/113420183,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-06,food_heavy,1/2,1/4,1/4,1/20,1848825/2271659,5599400/9086763,1838240/1817301,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-07,baseline,2/5,1/4,7/20,1/20,2350700/7619019,52895700/464765479,233889700/464754639,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-07,food_heavy,1/2,1/4,1/4,1/20,4826060/3728231,2277700/2071267,27761300/18640899,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-08,baseline,2/5,1/4,7/20,1/20,-1841467/1184388,-10342835/5921993,-16143670/11843769,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-08,food_heavy,1/2,1/4,1/4,1/20,-324700/1588271,-235675/595608,-1570/119119,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-09,baseline,2/5,1/4,7/20,1/20,-50805150/26682361,-251460925/120071007,-205785425/120070192,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-09,food_heavy,1/2,1/4,1/4,1/20,-684955/969513,-49622/55401,-5015250/9695081,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-10,baseline,2/5,1/4,7/20,1/20,-2878570/1738869,-89819860/48688431,-71380060/48688213,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-10,food_heavy,1/2,1/4,1/4,1/20,-12950/26023,-269920/393469,-434600/1405237,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-11,baseline,2/5,1/4,7/20,1/20,18332100/123202987,-9915800/246406689,6403400/18954243,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-11,food_heavy,1/2,1/4,1/4,1/20,5794300/3318921,3165/2032,9628650/4978361,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-12,baseline,2/5,1/4,7/20,1/20,-839612/9785223,-1125630/4077193,2555720/24462947,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2022-12,food_heavy,1/2,1/4,1/4,1/20,4434500/3292179,81640/70547,1517740/987649,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-01,baseline,2/5,1/4,7/20,1/20,-59919900/164618443,-273682700/493856829,-85836700/493853629,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-01,food_heavy,1/2,1/4,1/4,1/20,1705420/1330251,21795900/19953833,29366700/19953689,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-02,baseline,2/5,1/4,7/20,1/20,-16772575/63047754,-14262600/31524067,-5019950/63047349,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-02,food_heavy,1/2,1/4,1/4,1/20,17510/26727,1190575/2539076,2136325/2539053,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-03,baseline,2/5,1/4,7/20,1/20,393245/6524916,-1571085/13049974,628813/2609937,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-03,food_heavy,1/2,1/4,1/4,1/20,672425/1309748,1741750/5239037,242510/349263,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-04,baseline,2/5,1/4,7/20,1/20,-2100670/13315927,-4467770/13316079,8881/443859,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-04,food_heavy,1/2,1/4,1/4,1/20,196925/267579,746675/1337908,815050/891921,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-05,baseline,2/5,1/4,7/20,1/20,700318/2166083,802505/5415266,899695/1805049,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-05,food_heavy,1/2,1/4,1/4,1/20,587975/604827,8675850/10886983,2498250/2177357,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-06,baseline,2/5,1/4,7/20,1/20,1844695/1148736,5645390/3938569,9805526/5513867,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-06,food_heavy,1/2,1/4,1/4,1/20,242030/123543,1241675/694936,592465/277969,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-07,baseline,2/5,1/4,7/20,1/20,77482775/46756256,417138650/280540131,512654650/280534841,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-07,food_heavy,1/2,1/4,1/4,1/20,21402450/11325559,1947645/1132564,1296025/629193,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-08,baseline,2/5,1/4,7/20,1/20,223670375/69912548,70550125/23304516,235690375/69911523,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-08,food_heavy,1/2,1/4,1/4,1/20,645175/256026,2203775/938772,1516505/563251,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-09,baseline,2/5,1/4,7/20,1/20,5842600/1900503,1637946200/564455231,38990600/12009433,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-09,food_heavy,1/2,1/4,1/4,1/20,54981800/22732143,51043800/22732303,2356792/909279,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-10,baseline,2/5,1/4,7/20,1/20,26735825/12032804,8979550/4375601,15014550/6277931,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-10,food_heavy,1/2,1/4,1/4,1/20,10353/5552,2469875/1457407,1186180/582957,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-11,baseline,2/5,1/4,7/20,1/20,3004375/4643783,143025500/297202737,80511500/99067129,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-11,food_heavy,1/2,1/4,1/4,1/20,976450/6025721,-2680/803427,157840/482059,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-12,baseline,2/5,1/4,7/20,1/20,152137550/149177827,2658475/3107884,44167075/37294293,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2023-12,food_heavy,1/2,1/4,1/4,1/20,23195/60639,663275/3031947,1656225/3031952,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-01,baseline,2/5,1/4,7/20,1/20,2577450/50998051,-34060300/305989551,64989700/305986961,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-01,food_heavy,1/2,1/4,1/4,1/20,-39730/43043,-4509100/4160817,-1903220/2496497,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-02,baseline,2/5,1/4,7/20,1/20,20752346/12054711,15647455/10045658,56819365/30136571,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-02,food_heavy,1/2,1/4,1/4,1/20,703675/1225367,5036350/12253689,9037150/12253647,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-03,baseline,2/5,1/4,7/20,1/20,738097600/295260603,344515300/147631779,196791150/73814387,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-03,food_heavy,1/2,1/4,1/4,1/20,2512625/1501456,6038000/4003907,2008000/1091961,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-04,baseline,2/5,1/4,7/20,1/20,206886300/73559809,32435425/12260109,219160050/73558939,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-04,food_heavy,1/2,1/4,1/4,1/20,1081400/598009,818375/498344,236150/119601,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-05,baseline,2/5,1/4,7/20,1/20,1498890200/582762723,1401176200/582768043,532201400/194252401,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-05,food_heavy,1/2,1/4,1/4,1/20,1307000/818467,2263000/1582377,41861000/23735423,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-06,baseline,2/5,1/4,7/20,1/20,198586700/96521283,273474300/144782617,53714300/24130197,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-06,food_heavy,1/2,1/4,1/4,1/20,15474400/11826771,3374125/2956697,349046/236535,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-07,baseline,2/5,1/4,7/20,1/20,425323400/289667787,188225950/144834231,118548725/72416753,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-07,food_heavy,1/2,1/4,1/4,1/20,3266150/5930441,60664/158145,1702960/2372177,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-08,baseline,2/5,1/4,7/20,1/20,503117500/596676729,404818500/596677429,31653500/31403991,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-08,food_heavy,1/2,1/4,1/4,1/20,10475700/24651209,6479100/24651221,253900/432477,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-09,baseline,2/5,1/4,7/20,1/20,560259900/619658533,460718900/619657353,5452900/5121153,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-09,food_heavy,1/2,1/4,1/4,1/20,6287300/8591911,705300/1227413,4582500/5155157,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-10,baseline,2/5,1/4,7/20,1/20,14854765/15594384,9882852/12475499,6311260/5670687,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-10,food_heavy,1/2,1/4,1/4,1/20,675250/2152633,2016500/12915767,243460/516633,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-11,baseline,2/5,1/4,7/20,1/20,1057125/348376,148118750/51559623,39750/12437,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-11,food_heavy,1/2,1/4,1/4,1/20,13208750/6390663,304795/159766,1185475/532557,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-12,baseline,2/5,1/4,7/20,1/20,401624050/151702329,753197100/303404633,853299100/303404583,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2024-12,food_heavy,1/2,1/4,1/4,1/20,1751920/834827,12121600/6261187,884825/391326,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-01,baseline,2/5,1/4,7/20,1/20,71621210/20478511,20479133/6143577,1263685/345142,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-01,food_heavy,1/2,1/4,1/4,1/20,1179950/436479,5361775/2109653,3626645/1265786,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-02,baseline,2/5,1/4,7/20,1/20,656366450/308351333,303029975/154175604,117778825/51391893,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-02,food_heavy,1/2,1/4,1/4,1/20,714095/425294,6458650/4252937,938790/510353,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-03,baseline,2/5,1/4,7/20,1/20,521442350/306640227,235657425/153320101,285784925/153320076,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-03,food_heavy,1/2,1/4,1/4,1/20,7912325/6334029,13786550/12668051,5954250/4222687,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-04,baseline,2/5,1/4,7/20,1/20,101564975/38545466,30700/12417,431317900/154181789,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-04,food_heavy,1/2,1/4,1/4,1/20,111235/53004,493208/254419,14366200/6360483,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-05,baseline,2/5,1/4,7/20,1/20,110116175/76353767,97612175/76353672,122620175/76353837,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-05,food_heavy,1/2,1/4,1/4,1/20,4371275/3153806,3863675/3153801,975775/630762,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-06,baseline,2/5,1/4,7/20,1/20,31326850/51029543,8614975/19136013,4251475/5467468,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-06,food_heavy,1/2,1/4,1/4,1/20,564700/789381,140018/252601,5534750/6315069,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-07,baseline,2/5,1/4,7/20,1/20,342493/768911,8672120/30756333,6242440/10252179,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-07,food_heavy,1/2,1/4,1/4,1/20,464900/706153,79075/158884,325325/397212,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-08,baseline,2/5,1/4,7/20,1/20,7455370/6111981,29632/28101,3386312/2444797,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-08,food_heavy,1/2,1/4,1/4,1/20,2021790/1263283,3632880/2526563,2474600/1403649,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-09,baseline,2/5,1/4,7/20,1/20,4370200/17190619,28030100/309429427,129297100/309432757,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-09,food_heavy,1/2,1/4,1/4,1/20,7220600/12748197,516350/1274813,463885/637413,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-10,baseline,2/5,1/4,7/20,1/20,407331600/313704631,8104650/7129619,25447700/17428107,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-10,food_heavy,1/2,1/4,1/4,1/20,288100/172887,1396050/926177,5917575/3241642,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-11,baseline,2/5,1/4,7/20,1/20,-66237775/157973646,-183353050/315943367,-27199350/105317039,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-11,food_heavy,1/2,1/4,1/4,1/20,-54175/6535583,-145150/871401,1960550/13071313,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-12,baseline,2/5,1/4,7/20,1/20,-54980600/322972327,-53168300/161484521,-151025/13457313,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2025-12,food_heavy,1/2,1/4,1/4,1/20,-592400/4460091,-16675/57673,157100/6690203,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-01,baseline,2/5,1/4,7/20,1/20,176961000/72665221,1488739000/653980769,1696559000/653993009,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-01,food_heavy,1/2,1/4,1/4,1/20,14866040/5424091,70099400/27120239,8729000/3013407,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-02,baseline,2/5,1/4,7/20,1/20,496673240/129759949,158670680/43252947,517334440/129761017,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-02,food_heavy,1/2,1/4,1/4,1/20,104555600/26861373,20071600/5372237,108753200/26861553,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-03,baseline,2/5,1/4,7/20,1/20,26497880/9895977,107841880/42882283,365419240/128648513,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-03,food_heavy,1/2,1/4,1/4,1/20,74174800/26593493,7769200/2954817,3137072/1063745,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-04,baseline,2/5,1/4,7/20,1/20,-16112540/6086467,-359708340/127814519,-2348284/946793,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-04,food_heavy,1/2,1/4,1/4,1/20,-21734300/8791749,-13905420/5275003,-60878700/26375471,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-05,baseline,2/5,1/4,7/20,1/20,-26055800/640095657,-131591800/640091317,26493400/213366599,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-05,food_heavy,1/2,1/4,1/4,1/20,-1768520/5260941,-22808/45747,-4570600/26304877,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-06,baseline,2/5,1/4,7/20,1/20,29184950/35771341,105033525/160970117,157631025/160971902,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-06,food_heavy,1/2,1/4,1/4,1/20,790170/2647453,910475/6618591,3040375/6618672,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-07,baseline,2/5,1/4,7/20,1/20,232850650/162224769,25805800/20277993,64813725/40556386,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-07,food_heavy,1/2,1/4,1/4,1/20,62725/61846,2852325/3339667,156879/133588,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-08,baseline,2/5,1/4,7/20,1/20,215584750/166372537,47247125/41592858,10090875/6932233,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-08,food_heavy,1/2,1/4,1/4,1/20,2986875/3433234,244770/343321,1175350/1144419,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-09,baseline,2/5,1/4,7/20,1/20,2445715/2072906,33764740/33166287,8899628/6633339,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-09,food_heavy,1/2,1/4,1/4,1/20,463750/1713337,765100/6853299,588980/1370679,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-10,baseline,2/5,1/4,7/20,1/20,-44302900/329647531,-2738525/9156791,4990550/164825243,not strictly identified,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-10,food_heavy,1/2,1/4,1/4,1/20,-5521800/6814943,-1471800/1514417,-252600/389429,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-11,baseline,2/5,1/4,7/20,1/20,134217000/662274833,8681000/220755951,242391000/662281613,Baguio higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09
+2026-11,food_heavy,1/2,1/4,1/4,1/20,-2569240/5471517,-17231400/27357277,-1692200/5471577,Pangasinan higher,independent-closed-cpi-box,Philippine Statistics Authority OpenSTAT table 0012M4ACP22,2026-12-09

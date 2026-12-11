@@ -13,6 +13,12 @@ Which rose faster, prices in Baguio City or prices in Pangasinan? The monthly al
 
 In November 2026, hold transport at 25% and move some of the housing budget to food. At 40% food, Baguio City's hypothetical basket grew 0.20266 percentage points faster than Pangasinan's. At 50% food it grew 0.46957 points slower. The gap changes sign between 42.9768% and 42.9769% food when you use the published one-decimal indexes. Those digits locate the tie for these inputs; they tell us nothing about the precision of a household budget. Run `python basket_case.py` to check the two sides.
 
+## How much does the published precision matter?
+
+The two November rankings still reverse if each reported CPI level can vary independently by 0.05 index points either way. At 40% food the Baguio-minus-Pangasinan gap ranges from +0.03932 to +0.36599 percentage points. At 50% food it ranges from −0.62987 to −0.30927. Near 42.9768% food either sign is possible.
+
+Run `python precision_envelope.py --all` for all 95 months. Five of the ten switches measured from published levels keep both strict rankings throughout the assumed intervals. The [method and examples](docs/precision-envelope.md) explain the assumption; the [190-row CSV](outputs/basket-precision.csv) gives the exact fractions behind the rounded answers.
+
 ## Two different comparisons
 
 The official headline series tracks the year-over-year percentage change in the PSA all-items CPI. You need actual prices in pesos to tell which place is more expensive.
