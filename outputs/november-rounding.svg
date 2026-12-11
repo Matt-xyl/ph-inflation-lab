@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="330" viewBox="0 0 420 275" role="img" aria-labelledby="title desc">
+  <title id="title">November 2026: two food budgets on opposite sides of a tie</title>
+  <desc id="desc">Baguio City minus Pangasinan. 40% food: +0.03932 to +0.36599 percentage points. 50% food: −0.62987 to −0.30927 percentage points. Transport stays at 25%. Each CPI level can vary independently by 0.05 index points either way.</desc>
+  <rect width="420" height="275" fill="#fff"/>
+  <g fill="#192b2e" font-family="Arial, Helvetica, sans-serif" font-size="15">
+  <text x="20" y="30" font-size="21" font-weight="bold">Inflation gap, November 2026</text>
+  <text x="20" y="53">Baguio City minus Pangasinan, percentage points</text>
+  <line id="zero" x1="261.818" x2="261.818" y1="75" y2="236" stroke="#606a6c" stroke-width="1.5"/>
+  <g id="baseline">
+    <text x="20" y="92" font-size="18" font-weight="bold">40% food</text>
+    <text x="124" y="92" font-size="15">Baguio City higher</text>
+    <path d="M20 110H400" stroke="#c9cfd0"/>
+    <line class="range" x1="275.403" x2="388.252" y1="110" y2="110" stroke="#165c68" stroke-width="5"/>
+    <path d="M275.403 103v14 M388.252 103v14" stroke="#165c68" stroke-width="2.5"/>
+    <g paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round"><text x="275.403" y="134" text-anchor="middle" class="lower">+0.03932</text>
+    <text x="388.252" y="134" text-anchor="end" class="upper">+0.36599</text></g>
+  </g>
+  <g id="food_heavy">
+    <text x="20" y="174" font-size="18" font-weight="bold">50% food</text>
+    <text x="124" y="174" font-size="15">Pangasinan higher</text>
+    <path d="M20 192H400" stroke="#c9cfd0"/>
+    <line class="range" x1="44.228" x2="154.979" y1="192" y2="192" stroke="#165c68" stroke-width="5"/>
+    <path d="M44.228 185v14 M154.979 185v14" stroke="#165c68" stroke-width="2.5"/>
+    <g paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round"><text x="44.228" y="216" text-anchor="middle" class="lower">−0.62987</text>
+    <text x="154.979" y="216" text-anchor="middle" class="upper">−0.30927</text></g>
+  </g>
+  <path d="M20 236H400" stroke="#666"/>
+  <path d="M54.545 236v5" stroke="#666"/><text x="54.545" y="259" text-anchor="middle">−0.6</text>
+  <path d="M158.182 236v5" stroke="#666"/><text x="158.182" y="259" text-anchor="middle">−0.3</text>
+  <path d="M261.818 236v5" stroke="#666"/><text x="261.818" y="259" text-anchor="middle">0 (tie)</text>
+  <path d="M365.455 236v5" stroke="#666"/><text x="365.455" y="259" text-anchor="middle">+0.3</text>
+  </g>
+</svg>

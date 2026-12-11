@@ -2,6 +2,19 @@
 
 Which rose faster, prices in Baguio City or prices in Pangasinan? The monthly all-items consumer price indexes (CPI) give one answer. Two hypothetical baskets let you see how the ranking changes if food takes up more of the budget.
 
+![November 2026 basket inflation in Baguio City minus Pangasinan: at 40% food, +0.03932 to +0.36599 percentage points; at 50% food, −0.62987 to −0.30927. Neither range includes zero.](outputs/november-rounding.svg)
+
+Transport stays at 25% in both baskets. Each published CPI level can vary independently by ±0.05 index points in this calculation. [Read the chart as a table](docs/precision-envelope.md) or rebuild it with `python plot_november.py`.
+
+<details>
+<summary>Exact ranges in percentage points</summary>
+
+At 40% food, Baguio City's basket inflation is higher. The gap runs from `8681000/220755951` to `242391000/662281613` percentage points.
+
+At 50% food, Pangasinan's is higher. The gap runs from `-17231400/27357277` to `-1692200/5471577` percentage points.
+
+</details>
+
 ## Branches & Major Variants
 
 | Branch | Finding |
