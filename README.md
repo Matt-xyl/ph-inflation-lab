@@ -1,6 +1,6 @@
-# Philippine Inflation Lab
+# Consumer prices in Baguio City and Pangasinan
 
-Which rose faster, prices in Baguio City or prices in Pangasinan? The monthly all-items consumer price indexes (CPI) give one answer. Two hypothetical baskets let you see how the ranking changes if food takes up more of the budget.
+The November 2026 comparison depends on how much of the budget goes to food. With 40% allocated to food, prices in the hypothetical basket rose faster in Baguio City. At 50%, they rose faster in Pangasinan. The analysis compares both baskets with the monthly all-items consumer price index (CPI) for each area.
 
 ![November 2026 basket inflation in Baguio City minus Pangasinan: at 40% food, +0.03932 to +0.36599 percentage points; at 50% food, −0.62987 to −0.30927. Neither range includes zero.](outputs/november-rounding.svg)
 
@@ -15,14 +15,14 @@ At 50% food, Pangasinan's is higher. The gap runs from `-17231400/27357277` to `
 
 </details>
 
-## Branches & Major Variants
+## Spending weights and regional comparisons
 
 | Branch | Finding |
 |---|---|
-| [Basket-weight flip atlas](https://github.com/Matt-xyl/ph-inflation-lab/tree/variant/simplex-flip-atlas) | With transport fixed at 25%, the November 2026 ranking changes near 42.97685% food. |
-| [Regional comparison](https://github.com/Matt-xyl/ph-inflation-lab/tree/variant/regional-panel) | CAR versus Ilocos gave the opposite inflation ranking to Baguio versus Pangasinan in 17 of 95 paired months. |
+| [Basket weights](https://github.com/Matt-xyl/ph-regional-inflation/tree/variant/simplex-flip-atlas) | With transport fixed at 25%, the November 2026 ranking changes near 42.97685% food. |
+| [Regional comparison](https://github.com/Matt-xyl/ph-regional-inflation/tree/variant/regional-panel) | CAR versus Ilocos gave the opposite inflation ranking to Baguio versus Pangasinan in 17 of 95 paired months. |
 
-## One month, a different answer
+## Effect of food spending on the comparison
 
 In November 2026, hold transport at 25% and move some of the housing budget to food. At 40% food, Baguio City's hypothetical basket grew 0.20266 percentage points faster than Pangasinan's. At 50% food it grew 0.46957 points slower. The gap changes sign between 42.9768% and 42.9769% food when you use the published one-decimal indexes. Those digits locate the tie for these inputs; they tell us nothing about the precision of a household budget. Run `python basket_case.py` to check the two sides.
 
